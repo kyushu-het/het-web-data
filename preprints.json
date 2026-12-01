@@ -3860,6 +3860,16 @@
     "doiUrl": ""
   },
   {
+    "reportNumber": "KYUSHU-HET-388",
+    "authors": "Yuma Furuta, So Matsuura",
+    "title": "Positive diagonal congruence and weight transformations of Ihara zeta functions",
+    "arxivId": "2611.36863",
+    "arxivUrl": "https://arxiv.org/abs/2611.36863",
+    "inspireUrl": "https://inspirehep.net/literature/3234372",
+    "journalRef": "",
+    "doiUrl": ""
+  },
+  {
     "reportNumber": "KYUSHU-HET-390",
     "authors": "Yuma Furuta, Yuya Kusuki, Toshiki Onagi, and Yin Tang",
     "title": "Energy and Charge Transmission at Conformal Interfaces: Relations and Bounds",
