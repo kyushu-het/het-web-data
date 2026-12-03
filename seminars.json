@@ -9,6 +9,7 @@
     "title": "ニュートリノ質量分光の実現に向けて",
     "abstract": "質量の絶対値測定、マヨラナ性の検証、質量階層性の決定はニュートリノ物理に残された最後の課題である。これらを直接測る方法としての原子ニュートリノを用いた質量分光が提案されている。\n本講演では、ニュートリノ質量分光に必要となるアイデアを紹介し、その実現に向けた取り組みを議論する。特に、ニュートリノ対放射の背景事象となるQED過程を抑制する方法として、光のバンドギャップを用いる方法を提案する。",
     "note": "金曜13:30開始",
+    "status": "確定",
     "fy": 2019
   },
   {
@@ -21,6 +22,7 @@
     "title": "【大学院集中講義】素粒子標準理論とそれを超える物理におけるフレーバーとCPの破れ",
     "abstract": "これまで素粒子標準理論は数多くの実験結果を説明することに成功してきた。\nしかし宇宙暗黒物質をはじめとして、この理論では説明することができない現象が見つかっている。近年、フレーバー数やCP対称性を破る素粒子反応において、標準理論を超える物理現象が報告されている。\nこの講義では、これらの現象を理解して標準理論を超える物理の手がかりを得るために、素粒子標準理論とそれを超える物理について基礎から説明する。",
     "note": "12/25 10:30〜12:00, 13:00〜17:00（物理会議室 A711）、12/26 10:30〜12:00, 13:00〜16:00、12/27 10:30〜12:00（12/26〜27は物理講義室 B211）。",
+    "status": "確定",
     "fy": 2019
   },
   {
@@ -33,6 +35,7 @@
     "title": "【教室談話会】フレーバーアノマリー",
     "abstract": "近年注目されているフレーバー実験から報告された標準理論を超える物理現象について説明する。とくに、この現象をどのような素粒子模型によって説明することができるのか紹介する。\nまた、将来の実験においてどのようにシナリオを検証していくのか議論する。",
     "note": "",
+    "status": "確定",
     "fy": 2019
   },
   {
@@ -45,6 +48,7 @@
     "title": "t Hooft アノマリー整合条件とフェルミオン双線形凝縮のないカイラル対称性の破れ",
     "abstract": "t Hooft アノマリー整合条件は強結合の場の理論の解析において有用な手法の一つである。最近では、高次形式対称性などの新しいタイプの対称性を含むような't Hooftアノマリー整合条件を用いて、場の理論の相構造について新しい結果が得られている。今回は、この't Hooftアノマリー整合条件について説明した後、あるクラスのゲージ理論への応用について述べる。特にSU(6)ゲージ理論で3階反対称テンソル表現のWeylフェルミオンを一つ含むような理論では、フェルミオン双線形凝縮はないにもかかわらず、カイラル対称性が破れるというエキゾチックなことが起こることを説明する。",
     "note": "月曜15:00開始",
+    "status": "確定",
     "fy": 2019
   },
   {
@@ -57,6 +61,7 @@
     "title": "Necessity and Insufficiency of Scale Invariance for solving Cosmological Constant Problem",
     "abstract": "I begin the talk explaining what, I think, is the essential point of the cosmological constant problem. I first claim that the classical scale invariance is a NECESSARY condition for the calculability of the vacuum energy. Then, I discuss how SUFFICIENT the scale invariance is for solving the cosmological constant problem as well as the gauge hierarchy problem. In particular, I point out that the quantum scale invariance alone is not yet sufficient to avoid the superfine tuning of coupling constants for realizing vanishingly small cosmological constant.",
     "note": "水曜15:00開始",
+    "status": "確定",
     "fy": 2019
   },
   {
@@ -69,6 +74,7 @@
     "title": "ダークセクターの熱化に関する相対論的効果",
     "abstract": "ダークセクターと標準模型粒子の間の相互作用が非常に弱く、脱結合している場合、これらの2つのセクターは独立な温度で熱化される。このとき通常は、簡単のため位相分布関数としてマクスウェル-ボルツマン分布を用いるが、ここでは最も簡単な実スカラー暗黒物質模型において、ボーズ-アインシュタイン分布を用いてダークセクターでの反応率を正確に計算することを考える。特に温度が高いときはマクスウェル-ボルツマン分布を用いて計算された近似的な反応率よりも大きくなり、この効果が無視できないことを示す。また、暗黒物質の残存量の計算に対して、この効果の影響を調べる。",
     "note": "火曜15:00開始",
+    "status": "確定",
     "fy": 2019
   },
   {
@@ -81,6 +87,7 @@
     "title": "低いスケールで破れるU(1)_{L_mu-L_tau}ゲージ対称性によるシーソー模型",
     "abstract": "低いスケールで破れるU(1)_{L_mu-L_tau}ゲージ群による標準模型の拡張模型は、MeV程度のL_mu-L_tauゲージボソンの寄与によってミューオンの異常時期能率(ミューオンg-2)を説明することが出来ることが知られている。本研究では上述のゲージボソンを含み、ニュートリノの質量と混合を実現するくりこみ可能な理論を構築した。この模型ではニュートリノの小さな質量は線形および逆シーソー模型の組み合わせによって説明され、質量行列の一部がゼロになることで強い制限が得られる。この制限を用い、ニュートリノの質量和への制限やニュートリノを放出しない二重ベータ崩壊実験による模型の検証可能性について議論した。また、MeVスケールのスカラーによる高エネルギー宇宙ニュートリノの観測に与える影響についても議論した。",
     "note": "【中止】九大の危機管理要請（不要不急イベント延期・中止）により中止",
+    "status": "中止",
     "fy": 2019
   },
   {
@@ -93,6 +100,7 @@
     "title": "Holography from field theories: a realization of AdS/CFT correspondence and beyond",
     "abstract": "We argue that the Anti-de-Sitter (AdS) geometry in $d+1$ dimensions naturally emerges from an arbitrary conformal field theory in $d$ dimensions using the free flow equation. We first show that an induced metric defined from the flowed field generally corresponds to the quantum information metric, called the Bures or Helstrom metric, if the flowed field is normalized appropriately. We next verify that the induced metric computed explicitly with the free flow equation always becomes the AdS metric when the theory is conformal. We also show that the conformal symmetry in $d$ dimensions converts to the AdS isometry in $d+1$ dimensions after $d$ dimensional quantum averaging. This guarantees the emergence of AdS geometry without explicit calculation.\nWe next apply this method to non-relativistic systems with anisotropic scaling symmetries, such as Lifshitz field theories and Schr\\”odinger invariant theories. In consequence we obtain a new hybrid geometry of Lifshitz and Schr\\”odinger spacetimes as a general holographic geometry. We also show that the bulk hybrid geometry is realized by an Einstein-Maxwell-Higgs system plus a gauge fixing term for diffeomorphism, which may be interpreted as a holographic dual of a general non-relativistic system at the boundary.",
     "note": "",
+    "status": "確定",
     "fy": 2019
   },
   {
@@ -105,6 +113,7 @@
     "title": "Constraints on possible dynamics of QCD by symmetry and anomaly",
     "abstract": "Low-energy dynamics of Quantum Chromodynamics (QCD) is an important subject for nuclear and hadron physics, but it is a strongly coupled system and difficult to solve. In this situation, symmetry and also anomaly give us an important guide to make a solid conclusion on possible behaviors of QCD. We find a new discrete anomaly in massless QCD, which says that the baryon number current is anomalously broken under the background gauge field for vector-like flavor symmetry and discrete axial symmetry. To match this anomaly in the chiral-symmetry broken phase, the existence of baryons as Skyrmions is mandatory, and Skyrmion current must show the same anomaly. This is satisfied in the ordinary scenario of chiral symmetry breaking, but not satisfied in an exotic scenario of chiral symmetry breaking proposed by Stern about two decades ago. This anomaly also has an interesting application to QCD on a circle with the flavor-twisted boundary condition, called Z_N-twisted QCD, and I am planning to talk about it if time permits.",
     "note": "",
+    "status": "確定",
     "fy": 2019
   },
   {
@@ -117,6 +126,7 @@
     "title": "【文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -129,6 +139,7 @@
     "title": "Linking Planck scale to Electroweak scale -Asymptotically safe gravity and its implications for matter dynamics-",
     "abstract": "プランクスケールの物理と電弱スケールの物理の関係性を量子重力理論の観点から探る。量子重力理論は未だ完成されていないが、ここではその候補の一つである「漸近的安全な量子重力」を仮定する。漸近的安全な量子重力では、理論空間に非自明な固定点が存在し、その固定点周りで有限個のrelevant演算子で張られる紫外臨界面上でくりこみ可能な理論が構成される。一般に、非自明な固定点の存在は、摂動論では議論できないので、非摂動的手法が必要となる。したがって、漸近的安全な量子重力は「非摂動的にくりこみ可能な量子重力理論」とも言える。そのような非自明な固定点の存在は、汎関数くりこみ群(Wilsonくりこみ群)の手法を用いた解析により示唆されている。漸近的安全な量子重力の利点の一つは、低エネルギー物理への予言能力を持つことである。特に、物質場との結合を考えることで、低エネルギーでの素粒子の質量などを予言することができる。また、プランクスケールと電弱スケール間の大きなスケール差、いわゆるゲージ階層性問題に対して高エネルギー物理の観点から議論することができる。\n本講演ではまず、ゲージ階層性問題と漸近的安全な量子重力の基本的なアイデアについてのレビューを行う。そして、量子重力の揺らぎが物質場、特にスカラー場に与える影響を汎関数くりこみ群の手法を用いて解析し、スカラー場の結合定数がプランクスケールでどのように与えられるべきかを見る。そこからゲージ階層性問題解決の可能性と電弱スケールの起源について議論する。もし時間が許せば、近年の漸近的安全な量子重力と物質場に関して行われている研究についても触れる。",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -141,6 +152,7 @@
     "title": "Detecting Light Boson Dark Matter through Conversion into Magnon",
     "abstract": "Light boson dark matter such as axion or hidden photon can be resonantly converted into a magnon in a magnetic insulator under the magnetic field, which can be detected experimentally. We provide a quantum mechanical formulation for the magnon event rate and show that the result is consistent with that obtained by a classical calculation. Besides, it is pointed out that the experimental setup of the QUAX proposal for the axion detection also works as a detector of hidden photon dark matter. It has good sensitivity in the mass range around 1 meV, which is beyond astrophysical constraints. This talk is based on my work arXiv: 2001.10666.",
     "note": "火曜14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -153,6 +165,7 @@
     "title": "【文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -165,6 +178,7 @@
     "title": "Nuclear states and spectra in holographic QCD",
     "abstract": "A new method to study nuclear physics via holographic QCD is proposed. Multiple baryons in the Sakai-Sugimoto background are described by a matrix model which is a low energy effective theory of D-branes of the baryon vertices. We study the quantum mechanics of the matrix model and calculate the eigenstates of the Hamiltonian. The obtained states are found to coincide with known nuclear and baryonic states, and have appropriate statistics and charges. Calculated spectra of the baryon/nucleus for small baryon numbers show good agreement with experimental data. The model partially explains the magic numbers of light nuclei, N=2,8 and 20.",
     "note": "火曜14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -177,6 +191,7 @@
     "title": "Topological Nambu monopole in two Higgs doublet models",
     "abstract": "Two Higgs doublet model (2HDM), in which one more Higgs doublet is added to the Standard Model(SM), is one of the most simple extensions of the SM. 2HDM allows a solitonic object called the Nambu monopole, which is a magnetic monopole attached with two vortex strings.\nWe show that the monopole is topologically stable when the Higgs potential has a global U(1) symmetry and a $\\mathbb{Z}_2$ symmetry. We also discuss phenomenological implications of the monopole. This talk is based on arXiv:1904.09269 and 2003.08772.",
     "note": "火曜14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -189,6 +204,7 @@
     "title": "テンソルネットワーク法の場の理論への応用",
     "abstract": "テンソルネットワーク法は負符号問題のある格子場の理論を数値的に調べる上で有力なアプローチとして最近注目されています。このトークでは、複素スカラー場の理論やフェルミオンを含む系でのテンソル繰り込み群の手法とそれらの数値的な結果について報告します。時間が許せば、4次元系において計算コストを劇的に削減する新しい手法についてもお話しします。",
     "note": "火曜14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -201,6 +217,7 @@
     "title": "【文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -213,6 +230,7 @@
     "title": "Flow equation, black hole, and singularity",
     "abstract": "I will speak about recent progress on the study of holography by means of flow equation and general relativity. After I briefly review the flow equation approach and explain some of its consequences, I will move on to the application of this approach to realize a holographic geometry which is expected to describe a black hole. The resulting geometry has some striking properties as follows. i) It is an asymptotic Anti-de Sitter (AdS) black brane metric with some unknown matter contribution. ii) It has no coordinate singularity and milder curvature singularity. iii) Its time component decays exponentially at a certain AdS radial slice.\nAs a derivative of this research, we found a precise formula for a conserved quantity associated with a Killing vector available on a general curved space-time. Important consequences of this new formula are that i) well known black holes in general relativity have non-zero matter energy momentum tensor at their singularity, which means that any block hole is not a vacuum solution, ii) a mass for a compact star with internal structure cannot be written only by a surface integral.",
     "note": "火曜14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -225,6 +243,7 @@
     "title": "Gauge-invariant path-integral measure for the overlap Weyl fermions in 16 of SO(10)",
     "abstract": "We consider a lattice formulation of the SO(10) chiral gauge theory with left-handed Weyl fermions in the sixteen dimensional spinor representation 16 in the　framework of the overlap fermion/the Ginsparg-Wilson relation. In one approach, we propose a manifestly gauge-invariant path-integral measure for the left-handed Weyl field on the lattice using all the components of the Dirac field, but the right-handed part of which is just saturated completely by inserting a suitable product of the SO(10)-invariant 't Hooft vertices in terms of the right-handed field. In another approach, we try to prove the integrability conditions of the chiral determinant of overlap Weyl fermions through the APS index theorem and the bordism invariance of the eta-invariant on the lattice.",
     "note": "火曜14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -237,6 +256,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -249,6 +269,7 @@
     "title": "ダークセクターにおけるSO(10) \"GUT\"",
     "abstract": "暗黒物質の安定性という観点から、U(1)'ゲージ対称性をもつDirac粒子は自然な暗黒物質のモデルである。しかしそのままでは、どうしてU(1)'ゲージ場が存在するのか、また暗黒物質の質量がなぜ理論のカットオフスケールと比べて非常に小さくなっているのか、という疑問がある。我々はこのシンプルなモデルが、SO(10)'ゲージ群とその16表現をもつフェルミオンの低エネルギー有効理論において実現されることを見出した。特に暗黒物質の質量はあるダイナミカルスケールによって決定され、その小ささを自然に説明することができる。さらにU(1)'ゲージ相互作用の強さも予言することができ、暗黒物質の存在量も矛盾なく説明することができる。このモデルは標準理論のセクターでのSO(10)大統一理論と対をなす形をしており、暗黒物質のセクターでも\"大統一\"が起きていることを示唆している。",
     "note": "14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -261,6 +282,7 @@
     "title": "Electroweak effective field theory from massive scattering amplitudes",
     "abstract": "通常の場の理論の計算手法は, 対称性およびラグランジアンを仮定し, そこからファインマンルールを導き, ダイアグラムを計算し振幅を得て, その和の2乗のスピン平均をとることで散乱確率が求まる. これに対し, scattering amplitudes, on-shell amplitudes, modern amplitude method, またはspinor-helicity formalismと呼ばれる計算手法は, 通常とは異なり, 対称性の議論からダイレクトに散乱振幅を導くことができる. 例えばグルーオンの多体散乱振幅では, scattering amplitudesを用いればその計算を大幅に省略できることが知られている. このようなscattering amplitudesの手法は, ファインマンダイアグラムの計算からではわからない場の理論の持つ本質を抜き出すことができると期待されている.\n従来のscattering amplitudesは,（例外はあるものの）基本的にはmassless粒子に関する理論であった. この時, Lorentz対称性に含まれているU(1) little group変換を用いることがこの手法の要であった. 2017年, Arkani-Hamed, Huang, Huang氏らによってSU(2) little group変換を基とした, より拡張された計算手法が考案された. これにより, 任意のスピンを持つmassive粒子を含むscattering amplitudesの理論, massive-spinor formalismが構築された.\n本講演では, このmassive-spinor formalismを用いて, 電弱対称性の破れに関係する（すなわち, 質量や真空期待値, 縦波と関連している）計算を紹介する. これは従来のmasslessの手法ではできなかった. 特に, 本研究ではラグランジアンを仮定していない. そのため, 場の理論が本来持っているであろう, 電弱対称性の破れのいくつかの関係式を導いた (再導出した). 本講演はarXiv:1909.10551, arXiv:2008.09652を元にして行う.",
     "note": "14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -273,6 +295,7 @@
     "title": "magnetized torus のモジュラー対称性と現実的なクォークセクターの実現可能性",
     "abstract": "近年、標準模型のフレーバー構造の起源としてモジュラー対称性が注目を集めている。しかしながらモジュラー不変性の起源については限られた超弦理論のコンパクト化しか考えられておらず、実際にどのような有限モジュラー群や表現が低エネルギー有効理論で現れるのかはあまり理解されていない。我々はII型超弦の有効理論である magnetized torus の有効作用がモジュラー不変な理論としてどのような特徴を持つのか調べた。magnetized torus の作用はモジュラー群全体では不変でなく、むしろその部分群の下で不変であることを突き止めた。一方で、先行研究ではモジュラー群の性質を用いてレプトンのフレーバー構造を実現する多くの模型は作られていたが、クォークセクターについては深く考えられておらず、考えられたとしても理論のパラメータに不自然なチューニングが必要な模型が多かった。そこで我々はモジュラー群のウェイトと呼ばれる量に注目し、Froggatt-Nilesen like なクォークセクターを再現することで、自然にクォークヒエラルキーを再現する模型の構築を試みた。",
     "note": "14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -285,6 +308,7 @@
     "title": "高次対称性の破れに伴う南部・ゴールドストーンモードを数える",
     "abstract": "通常の対称性は点状の物体を荷電体として持つが、より一般には広がった物体を荷電体として持つような対称性が考えられ、高次対称性と呼ばれている。通常の対称性の場合と同様に、連続的な高次対称性が自発的に破れると、南部・ゴールドストーン(NG)モードとしてゼロ質量の励起状態が現れる。例えば、光子は「1次対称性」の破れに伴うNGモードと解釈することができる。\nこのセミナーでは、高次対称性の破れに伴うNGモードの性質を議論する[1]。通常の対称性の場合、NGモードの有効ラグランジアンを構成する方法としてコセット構成が用いられるが、この構成方法を高次対称性を含む場合に拡張した。これを用いて、必ずしもローレンツ不変ではない系で、NGモードの個数を与える公式を導出した。この公式は高次対称性の電荷の交換関係を含んでおり、通常の対称性の場合[2]の自然な一般化となっている。\n\n[1] Yoshimasa Hidaka, Yuji Hirono, Ryo Yokokura [arXiv:2007.15901]\n[2] H. Watanabe and H. Murayama, Phys. Rev. Lett. 108 (2012) 251602;\nY. Hidaka, Phys. Rev. Lett. 110 (2013) 091601.",
     "note": "14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -297,6 +321,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -309,6 +334,7 @@
     "title": "【大学院集中講義】場の量子論におけるアノマリー",
     "abstract": "場の理論において、対称性が量子レベルで微妙に破れる「アノマリー」という現象は古くから知られていましたが、近年になって物性物理のトポロジカル相や超弦理論に触発された発展で、アノマリーの概念的理解や、多様なアノマリーの種類の発見など、非常に進歩しています。それらの発展の一部分についてお話しします。背景知識としては、場の理論の教科書で習うようなアノマリーの初歩的な話について知っているのが望ましいです。",
     "note": "物理学特別講義１１。11/25 13:00〜14:30、11/26 10:30〜12:00, 13:00〜16:30、11/27 13:00〜17:30。",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -321,6 +347,7 @@
     "title": "【教室談話会】電荷テレポテーション",
     "abstract": "場の量子論での量子アノマリーにより、電荷が空間的に離れた２つの物体の間で荷電粒子を一切やり取りすることなく転送されるという現象をお話しします。２つの物体の典型的な例は磁気モノポールとアキシオンストリングなどで、量子アノマリーがどのように効いているかを説明することを目標にします。",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -333,6 +360,7 @@
     "title": "TeVスケールマヨロン生成と擬南部-ゴールドストンボソン暗黒物質の生成について\n(TeV Scale Majorogenesis and pNGB Dark Matter Creation)",
     "abstract": "暗黒物質の存在は、様々な宇宙論的な観測の結果から明らかであるが、その正体や生成機構については未だに未解明な問題が多く存在する。本研究では、TeVスケールの質量を持つマヨロンを暗黒物質の候補とし、その宇宙論的観測から課される制限と暗黒物質の生成機構について議論する。TeVスケールのマヨロン暗黒物質は、その崩壊幅の制限から典型的にGUTスケール程度のスカラー場の真空期待値(VEV)と非常に小さな右手型ニュートリノとのYukawa結合でなければならない。このため、暗黒物質の生成を、従来のWIMP暗黒物質のようなfreeze-outによって実現することが難しい。\n本発表では、マヨロンを生成する機構として、右巻きニュートリノからの崩壊、Higgsとのmixingcoupling、non-thermalに生成した右巻きニュートリノからの崩壊によるfreeze-in機構を議論する。また、上記のような大きなVEVによる対称性の破れから現れる擬南部-ゴールドストンボソン暗黒物質の生成機構やインフレーションとの関係について、現在進行中の研究についても紹介したい。\n本発表は、濱田佑氏、大畠隆弘氏、鈴木健太氏、吉岡興一氏との共同研究JHEP07(2020)105 arXiv:2004.00599[hep-ph]と藤間崇氏、吉岡興一氏との進行中の共同研究に基づく。",
     "note": "14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -345,6 +373,7 @@
     "title": "【素粒子実験・素粒子理論合同セミナー】ミューオン異常磁気能率と電気双極子能率の精密測定",
     "abstract": "ミューオンはスピン1/2を持つ素粒子で、双極子能率を通して磁場や電場と相互作用する。ミューオンの異常磁気（双極子）能率(g-2)は素粒子標準理論において極めて精密に計算することができる。先行実験ではミューオンg-2の測定値が標準理論の予想値よりも大きいという兆候が示された。現在、米国では従来の方法で新しい測定が行われている。日本ではミューオンを冷却して加速するという新しい方法でこの問題を解決すると共に、ミューオンの電気双極子能率を世界最高感度で探索する実験の準備を進めている。本セミナーではミューオンのg-2と電気双極子能率の精密測定の最前線について平易に解説する。",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -357,6 +386,7 @@
     "title": "【大学院集中講義】ヒッグス場の理論",
     "abstract": "2012年にHiggs粒子が発見され、素粒子物理学は大きく変わった。Higgs は粒子であると共に、真空や初期宇宙の歴史を決める場としての役割が重要である。この講義では、まず、Higgs粒子を発見したLHC実験を理解するため、「理論屋のための実験入門」からはじめる。次に、Higgs の真空構造を理解するために必要な有効作用と繰り込み群、異なるエネルギースケールが混在するときの処方箋について解説する。後半では、初期宇宙の歴史を決めるために重要な、有限温度での有効作用と電弱相転移について話し、時間があれば、相転移が引き起こす様々な帰結について解説する。",
     "note": "物理学特別講義17。1/7 9:00〜12:00、1/8 13:00〜16:00、1/13 9:00〜10:30、1/14 9:00〜12:00。",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -369,6 +399,7 @@
     "title": "【教室談話会】電弱階層性問題とプランクスケールの物理",
     "abstract": "電弱階層性問題をプランクスケールの物理で理解する一つの試みとして、私たちの宇宙が他の宇宙と弱く束縛し、連星（宇宙）系を構成している可能性について話す。特に、超弦理論のモジュラー変換を使い、回転するブレーン間の相互作用をどう計算できるかを説明する。",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -381,6 +412,7 @@
     "title": "【博士論文公聴会】Numerical study of infrared criticality of the supersymmetric Landau-Ginzburg model（超対称ランダウ・ギンツブルグ模型の赤外臨界点の数値的研究）",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -393,6 +425,7 @@
     "title": "レプトン原子核散乱で探る荷電レプトンフレーバーの破れ",
     "abstract": "荷電レプトンフレーバー非保存(CLFV)過程は、新物理探索における有用な探針のひとつである。第2世代のレプトンであるミューオンの存在が知られてから70年以上経過するが、未だCLFV過程が発見された報告はなく、そのことから素粒子模型には厳しい制約が与えられてきた。従来CLFV探索の手法としてレプトン稀崩壊が注目されることが多かったが、それらと相補的な手段として、レプトン線と原子核標的の散乱過程を利用したCLFV探索がこれまで数々の文献によって提案されている。レプトン原子核散乱を用いたCLFV探索は、稀崩壊探索と比べて始状態の粒子を大量に用意できるなどの利点があり、探索実験の実施によって素粒子模型に対する新たな制限を得られることが期待できる。\n本講演では、未知のスカラー粒子の媒介によってCLFVが引き起こされる場合に注目し、レプトン原子核散乱断面積の適切な定式化について述べる。特に、CLFVをもたらすスカラーが重いクォークと強く結合している場合、深非弾性散乱過程の断面積計算において、異なる枠組みのパートン分布関数を用いた計算を適切に接続することが重要となる。得られた計算結果を元に、近い将来に利用可能な高エネルギー・高強度の電子線(ないしミューオン線)を用いた探索が、新物理を制限する上でどれだけ有効となるかについて議論する。",
     "note": "14:00開始",
+    "status": "確定",
     "fy": 2020
   },
   {
@@ -405,6 +438,7 @@
     "title": "A model of electroweakly interacting non-abelian vector dark matter",
     "abstract": "In this talk, we propose a new electroweakly interacting spin-1 dark matter (DM) model. We consider the non-Abelian extension of electroweak symmetry. Namely, we extend the SU(2)$_L$ group in the Standard Model (SM) into the direct products of three SU(2) groups. We also impose the exchange symmetry between two of these SU(2) groups to realize the spin-1 stable spectrum. In this setup, the DM pair efficiently annihilate into SM particles through the electroweak interaction. Therefore, we can obtain the DM energy density correctly via the freeze-out mechanism. We also find not only electroweak processes but also Higgs exchange processes give the relevant contribution to determine the DM energy density. We conclude a next-generation DM direct detection experiment is an excellent probe of this Higgs contribution. This talk is based on JHEP 07 (2020) 136 [arXiv:2004.00884].",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -417,6 +451,7 @@
     "title": "Generalization of Higgs Effective Field Theory",
     "abstract": "Higgs effective field theory (HEFT) is the most general effective field theory consists of the Standard Model (SM) particles. The HEFT can describe various kinds of deviations from the SM, but it does not suit for deriving some predictions on the direct production of the new particles: because heavy new particles are integrated out in the EFT framework, the HEFT cannot treat the processes with these particles appearing in the initial and the final state, such as the production cross sections and the decay rates.\nIn order to overcome the above disadvantages, I will formulate a generalization of the HEFT (GHEFT). The GHEFT includes the arbitrary number of new scalar particles in addition to the SM particles. The GHEFT enables us to calculate these new scalars’ production cross sections and decay widths in model-independent manner. Focusing on the geometry of the GHEFT scalar sector, we found that some observables such as electroweak precision parameters were deeply related to the perturbative unitarity of the GHEFT.\nRecently, we extended the GHEFT so that it includes not only new scalars but also new fermions with arbitrary electromagnetic charges. We found that the scattering amplitudes involving these new fermions could also be described in a systematic way using the geometrical approach.\nThis talk is based on arXiv:1904.07618 and arXiv:2102.08519.",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -429,6 +464,7 @@
     "title": "Superradiant instability and black resonators",
     "abstract": "回転するブラックホールは超放射(rotational superradiance)により波を増幅するが、漸近AdS時空ではその波が時空内に閉じ込められることから超放射不安定性(superradiant instability)が起こり、その不安定性のバックリアクションを取り入れると元のブラックホールより対称性の低いブラックホール解が現れる、ということが知られている。本講演では、5次元等角運動量Myers-Perry-AdSブラックホールについて、等角運動量の場合の対称性に注目することで、超放射不安定性および派生するブラックホール解(hairy black hole, black resonator, hairy black resonator)を具体的に議論する。(参考文献：arXiv:2101.06325)",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -441,6 +477,7 @@
     "title": "Homotopy algebras and symmetry generators in field theories",
     "abstract": "Homotopy algebraic structure naturally appears in field theories, which provides an algebraic reformulation of perturbative QFT.\nIn this talk, I explain why / how such homotopy algebras appear in given field theories and their behavior under the perturbative path-integral.\nAfter a brief review of Lagrangian’s homotopy algebra, I show that this algebraic method can be applied to realization of given symmetries in effective theories.\nSeveral possible applications are also discussed.",
     "note": "16:30開始に変更",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -453,6 +490,7 @@
     "title": "Dark Photon from Light Scalar Boson Decays at FASER",
     "abstract": "FASER is one of the promising experiments which search for long-lived particles beyond the Standard Model. In this paper, we focus on dark photon associating with an additional U(1) gauge symmetry, and also a scalar boson breaking this U(1) gauge symmetry. We study the sensitivity to the dark photon originated from U(1)-breaking scalar decays. We find that a sizable number of dark photon signatures can be expected in wider parameter space than previous studies.",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -465,6 +503,7 @@
     "title": "Electroweak phase transition triggered by fermion sector",
     "abstract": "To realize first-order electroweak phase transition, it is necessary to generate a barrier in the thermal Higgs potential, which is usually triggered by scalar degree of freedom. We instead investigate phase transition patterns in pure fermion extensions of the standard model, and find that additional fermions with mass hierarchy and mixing could develop such a barrier and realize a strongly first-order phase transition in such models. In the Higgs potential with polynomial parametrization, the barrier can be generated in the following two patterns by fermionic reduction effects: (I) positive quadratic term, negative cubic term and positive quartic term or (II) positive quadratic term, negative quartic term and positive higher dimensional term, such as dimensional 6 operator.",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -477,6 +516,7 @@
     "title": "SMEFTにおける弾性正値性制限 vs Extremal Rayによる正値性制限",
     "abstract": "場の量子論の公理から導かれる正値性制限は、標準模型有効場理論（SMEFT）におけるウィルソン係数やその組み合わせの符号に対して理論的制約を与える。本講演では、正値性制限について導入から紹介した後電弱ゲージボゾンを例にとり、より完全なSMEFTへの正値性制限を得ることを目的とした2つのアプローチ：1) 任意の重なり合ったヘリシティや他の量子数を持つ状態の弾性散乱振幅を利用する伝統的な方法、2) 新たに提案された凸円錐のextremal rayを用いて許容係数空間を直接構築する方法を紹介する。(arXiv: 2009.04490 [hep-ph]に基づく)",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -489,6 +529,7 @@
     "title": "b → c \\ell ν 過程における素粒子標準模型および新物理模型の現象論",
     "abstract": "近年 B 中間 子のセミレプトニック崩壊 (B → Dτν ̄ および B → D∗τν ̄) に関する崩壊分岐比を用いた物理量 RD(∗)=BR(B → D∗τν ̄)/BR(B → D∗lν ̄) (ここで l = e, μ とする) では標準模型の予言と実験結果の間で統計的に優位な食い違いが指摘されている。標準模型において B → Dτν ̄ および B → D∗τν ̄ 遷移過程 を記述するには、非摂動な QCDの関与する B → D および B → D∗ の中間子遷移行列 (以下 Form Factor と 呼ぶ) を決定する必要がある。従来は Form Factor を決定する理論および実験的な制限が限られてい たため、Caprini, Lellouch, Neubert によって提唱された Unitarity からの制限を用いて現象論的に Form Factor のパラメータ数を減らした CLN 方式が使われていた。しかし、Belle実験の CLN方式を仮定しない一般的なデータの公開や格子計算を含む理論計算の発展により、Heacy Quark Effective Theory に基づいた、より一般的な方式の Form Factor を用いることが可能になった。我々はBelle 実験から公開された B → D∗lν ̄ の終状態粒子の崩壊角度依存性に 関するデータや QCD 和則の理論的制限の改善を行い、これらを基にForm Factorを決定した。この From Factor を用いて、Cabibbo-Kobayashi-Maskawa 行列要素 Vcb を計算し、|Vcb| = (39.7 ± 0.6) × 10−3 という結果を得た。これは PDGが公開している従来の値、|Vcb | = (39.5 ± 0.9) × 10−3 と不定性の範囲内で一致し、不定性が減少した。また、決定した Form Factor を用いて RD(∗) を再計算し、SM の予言として RD = 0.289 ± 0.004, RD∗ = 0.248 ± 0.001 という結果を得た。これは Heavy Flavor Average Group が公開している従来の値 RD = 0.299 ± 0.003, RD∗ = 0.268 ± 0.006 と比較し て、それぞれに 1-2σ 小さい値であり、この結果 、RD(∗) における実験結果の世界平均と標準模 型予言のずれが 4σ へ拡大した。さらにこの結果を新物理模型が説明する場合の、LHC 実験からの制限も議論する。",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -501,6 +542,7 @@
     "title": "波束形式の場の理論と時間境界効果",
     "abstract": "ガウス型波束を完全系として場の理論を展開することが可能である。石川らによって主張されていた時間境界効果の存在を、時間境界効果を仮定することなく導出する。具体的には、φφ→Φ→φφ散乱から Φ→φφ 崩壊の初期時間境界の存在を示す。同じものを、鞍点や極の言葉、および、Lefschetz thimbleの言葉でどう捉えられるかも議論する。時間があれば、ローレンツ不変な波束による完全系への一般化も議論する。",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -513,6 +555,7 @@
     "title": "vector portal and anomalies",
     "abstract": "近年、相互作用が極めて弱く質量がO(10)GeV以下の新粒子が注目を浴びている。\nこの様な新粒子はミュー粒子の異常磁気能率のずれやBe原子核の崩壊異常、宇宙ニュートリノのフラックスの減少などと関係している可能性があり多くの理論的研究がなされている。\nまた、Belle-II、FASER, SHiP, ILCといった高統計実験でこの様な新粒子の探索が開始、計画されており、これらの結果からどの様な新物理がどこまで明らかにできるかについても精力的に研究が行われている。\n本セミナーでは、自己紹介も兼ねてこれまでの研究成果を中心に弱結合する軽いベクトル粒子の物理を紹介する。",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -525,6 +568,7 @@
     "title": "QED in ERG",
     "abstract": "厳密くりこみ群を用いてゲージ論を構成する手法について議論する．\nゲージ論の最も簡単な例として QED を扱う．くりこみ群のフロー方程式と対称性の存在を保証する量子マスター方程式が二つの基本的な方程式である．\n厳密くりこみ群の手法において導入される運動量切断によってゲージ対称性は変形を受ける．量子マスター方程式は変形された対称性の存在を保証している．\nこの系で以下の二つのことを説明する：\n１）２つの基本方程式は，摂動論の範囲では無矛盾に解くことができる．\nただし，場合によってはワード恒等式が変形されるなどのことが起こる．\n２）非摂動的フロー方程式を導入し，これを用いて系の相構造を議論する．",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -537,6 +581,7 @@
     "title": "Electroweak phase transition in a complex singlet extension of the Standard Model with degenerate scalars",
     "abstract": "We study the feasibility of strong first-order electroweak phase transition (EWPT) in a degenerate-scalar scenario of a complex singlet extension of the Standard Model, in which a mass of an additional scalar is nearly degenerate with that of the Higgs boson, 125 GeV. This scenario is known to provide an exquisite solution for circumventing constraints from dark matter direct detection experiments due to cancellations between two scattering amplitudes mediated by two scalars. In the analysis of EWPT, we employ two gauge-invariant calculation schemes on the scalar potential and two familiar resummation methods in evaluating one-loop (gauge dependent) effective potential. We point out that one of the conditions for the strong first-order EWPT is incompatible with the known suppression mechanism of a dark matter cross-section scattering off the nucleons. Nevertheless, we find that strong first-order EWPT is still possible in the degenerate-scalar scenario by dodging dark matter constraints differently.",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -549,6 +594,7 @@
     "title": "Anomaly and Superconnection",
     "abstract": "時空に依存した質量を持つフェルミオンのアノマリーについて調べた。特に、偶数次元でU(N)×U(N)のカイラル対称性、奇数次元でU(N)のフレーバー対称性を持つ場合に注目し、藤川の手法を用いてアノマリーを計算した。その結果、これらのアノマリーが「superconnection」という数学で知られている道具を用いて綺麗に書けることを示す。\nこの「時空に依存した質量」を持つ系は様々な応用が考えられる。特に、質量を用いて境界がある系を実現することが可能であり、そのような系のアノマリーや指数定理について調べた。\n今回調べたアノマリーは、実は弦理論における対応物を考えることが可能である。この場の理論に対応する系を、Dブレーンを用いて実現する手法についても紹介する。\nこのトークは[arXiv:2106.01591]に基づく。",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -561,6 +607,7 @@
     "title": "Axion mass in antiferromagnetic insulators",
     "abstract": "We calculate axion potential in antiferromagnetic insulators from path integral. It is derived from the effective potential for the order parameter of the antiferromagnetic phase in insulators. Static and dynamical axions are defined consistently from the potential. Consequently antiferromagnetic/paramagnetic and topological/normal orders are classified. The dynamical axion is predicted in all phases and its mass turns out to be various values up to eV scale.",
     "note": "火曜17:00開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -573,6 +620,7 @@
     "title": "4次元$Z_2$格子ゲージ理論における非可逆なトポロジカル欠陥",
     "abstract": "近年、トポロジカルな欠陥の見方を用いた、対称性の概念の拡張に関する研究が盛んに行われ、大きく発展しようとしている。その一つの方向が、非可逆対称性である。これまで非可逆対称性は2次元の理論で主に研究され、大きな成果を挙げてきたが、それに比べて4次元での非可逆対称性は理解が進んでいない。今回、我々は4次元の純粋$Z_2$格子ゲージ理論におけるトポロジカルな欠陥を研究した。この理論は、1形式 $Z_2$中心対称性とKramers-Wannier-Wegner(KWW)双対性を持っている。我々は、Aasen, Mong, Fendley が2次元Ising模型で構成したのと同様の方法で、これらの$Z_2$対称性とKWW双対性に対応するトポロジカルな欠陥を構成した。その結果、KWW双対性欠陥は非可逆であることが判明した。つまり、この理論のKWW双対性は従来の意味での対称性ではないことが分かった。また、我々はこれらのトポロジカル欠陥の間のジャンクションを構成し、それを用いて交差関係式を導出した。これらの交差関係式を用いて、これらのトポロジカル欠陥の配位の期待値をいくつか計算した。",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -585,6 +633,7 @@
     "title": "Quantum corrections to WL scalar mass in flux compactification",
     "abstract": "Flux compactification has many attractive properties; attempt to explain the number of the generations of the standard model fermion, computation of Yukawa coupling. Recently, it has been shown that the quantum corrections to the masses of zero-mode of the higher dimensional gauge field (called Wilson-line (WL) scalar field) are canceled [1,2,3]. In this talk, we review these corrections are canceled thanks to a shift symmetry under the translation in extra spaces. Toward the hierarchy problem, we further study possibilities to realize a nonvanishing finite Wilson line (WL) scalar mass in flux compactification [4]. Generalizing loop integrals in the quantum correction to WL mass at one-loop, we derive the conditions for the loop integrals and mode sums in one-loop corrections to WL scalar mass to be finite. We further guess and classify the four-point and three-point interaction terms satisfying these conditions. As an illustration, the nonvanishing finite WL scalar mass is explicitly shown in a six-dimensional scalar QED by diagrammatic computation and effective potential analysis. This is the first example of finite WL scalar mass in flux compactification.",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -597,6 +646,7 @@
     "title": "Hidden structures in the landscape of heterotic line bundle models",
     "abstract": "We show that neural networks can detect hidden structures in the string landscape, in particular, heterotic string theory on Calabi-Yau threefolds with line bundles.\nIt turns out that three-generation models cluster in particular islands specified by deep autoencoder networks and k-means++ clustering.\nEspecially, we explore mutual relations between model parameters and the cluster with densest three-generation models (called ``3-generation island\\\").\nWe find that the 3-generation island has a strong correlation with the topological data of Calabi-Yau threefolds, namely, second Chern class of the tangent bundle of the Calabi-Yau threefolds.\n\nRef. : H. Otsuka and K. Takemoto, JHEP 05, 047 (2020) [arXiv:2003.11880 [hep-th]].",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -609,6 +659,7 @@
     "title": "【大学院集中講義】高次対称性入門",
     "abstract": "現代物理において対称性は重要な概念である．近年，点粒子に作用する大域的対称性は，渦糸やドメインウォールといった広がりを持つ物体に対する大域的対称性(高次対称性)に拡張され，その自発的破れやアノマリーなどを議論できるようなった．本講義では，場の量子論における高次対称性の基礎的な概念とその応用を紹介する．\n\nSymmetry is an important concept in modern physics. In recent years, global symmetries acting on point particles have been extended to global symmetries for extended objects such as vortices and domain walls, which are called higher-form symmetries. As with ordinary symmetries, we can also consider the spontaneous breaking of higher form symmetries and anomalies. In this lecture, we will study the basic concept of higher-form symmetries in quantum field theory and its applications.",
     "note": "物理学特別講義26。2/2 13:00〜16:20、2/3 10:30〜12:00, 14:50〜16:20、2/4 10:30〜12:00, 13:00〜16:20。",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -621,6 +672,7 @@
     "title": "【教室談話会】高次対称性の自発的破れと南部ゴールドストンモード",
     "abstract": "通常の対称性は，点状粒子に作用する対称性である．この概念は，広がった物体に作用する対称性にも一般化することができ，高次対称性と呼ばれる．通常の対称性と同じように高次対称性も自発的破れを起こす．連続的高次対称性が自発的に破れると，それにともない，ギャップレスモードが現れる．例えば，光子は高次対称性の自発的破れにともなう南部ゴールドストンモードと解釈できる．本講演では，Lorentz対称性がない系における高次対称性の自発的破れを議論し，通常の対称性と同じ様に２種類の南部-ゴールドストーンモードに分類できることを議論する．",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -633,6 +685,7 @@
     "title": "グラディエントフロー厳密くりこみ群の固定点構造",
     "abstract": "グラディエントフロー厳密繰り込み群（GFERG）[1]は、グラディエントフローに基づいてウィルソン作用を定義する枠組みである．GFERGはゲージ対称性を明白に保つため，ゲージ理論や量子重力の非摂動的側面を調べるための有望なアプローチとなっている．\n一方，スカラー模型の中には，これらの理論と似た性質を持ち，そのトイ模型として研究されているもの（例えばCP^N-1 模型や O(N) 非線形シグマ模型など）が存在する．\n本講演では，スカラー場の理論に対する一般的なグラディエントフロー方程式に付随するGFERG方程式の固定点構造を調べ．その結果，それが一般にWilson-Polchinski (WP) 方程式の固定点構造と同じであることを示す．加えて、GFERG方程式が固定点周りでWP方程式と似たくりこみ群の流れの構造を持つことを議論する．そしてこれらの結果を4-\\epsilon次元のO(N)非線形シグマモデルとWilson-Fisher固定点を用いて説明する．この講演は[2]に基づく．\n\n[1] H. Sonoda and H. Suzuki, PTEP2021 No.2, (2021) 023B05 [arXiv:2012.03568 [hep-th]]\n[2] Y.Abe, Y.Hamada and J.Haruna, [arXiv:2201.04111 [hep-th]]",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -645,6 +698,7 @@
     "title": "Landscape of Modular Symmetric Flavor Models",
     "abstract": "We study the moduli stabilization from the viewpoint of modular flavor symmetries. We systematically analyze stabilized moduli values in possible configurations of flux compactifications, investigating probabilities of moduli values and showing which moduli values are favorable from our moduli stabilization. Then, we examine their implications on modular symmetric flavor models. It is found that distributions of complex structure modulus τ determining the flavor structure are clustered at a fixed point with the residual ℤ3 symmetry in the SL(2, ℤ) fundamental region. Also, they are clustered at other specific points such as intersecting points between |τ|2 = k/2 and Re τ = 0, ±1/4, ±1/2, although their probabilities are less than the ℤ3 fixed point. In general, CP-breaking vacua in the complex structure modulus are statistically disfavored in the string landscape. Among CP-breaking vacua, the values Re τ = ±1/4 are most favorable in particular when the axio-dilaton S is stabilized at Re S = ±1/4. That shows a strong correlation between CP phases originated from string moduli.",
     "note": "",
+    "status": "確定",
     "fy": 2021
   },
   {
@@ -657,6 +711,7 @@
     "title": "エネルギー運動量テンソルを用いたソリトンの力学的構造の量子論的解析",
     "abstract": "質量項の符号が正であるような1+1次元実スカラー$\\phi^4$模型はキンクと呼ばれるソリトン解を持つことが知られている。本研究ではこの模型において、ソリトン周りの場の量子揺らぎがエネルギー運動量テンソル(EMT)分布に与える補正を結合定数の最低次まで解析する。この解析では、量子振動のゼロモードに由来する赤外発散が現れるという問題がある。これに対して、集団座標法を用いて、系のラグランジアンをソリトンの重心とその運動量を陽に含む形に書き直すことで、ゼロモードを除去する。また、ソリトンのEMT分布の量子補正の紫外発散は真空のEMT分布の量子補正との差をとり、質量くりこみを行うことで除去する。真空のEMT分布との引き算の際にはMode number cutoff (MNC)と呼ばれる正則化を用いる。得られたエネルギー密度の空間積分は既知の全エネルギーを再現すること及び応力がEMT保存則と無矛盾であることを示す。",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -669,6 +724,7 @@
     "title": "Hidden Photon and Axion Dark Matter from Symmetry Breaking",
     "abstract": "A light hidden photon or axion-like particle is a good dark matter candidate and they are often associated with the spontaneous breaking of dark global or gauged U(1) symmetry. We consider the dark Higgs dynamics around the phase transition in detail taking account of the portal coupling between the dark Higgs and the Standard Model Higgs as well as various thermal effects. We show that the (would-be) Nambu-Goldstone bosons are efficiently produced via a parametric resonance with the resonance parameter q∼1 at the hidden symmetry breaking. In the simplest setup, which predicts a second order phase transition, this can explain the dark matter abundance for the axion or hidden photon as light as sub eV. Even lighter mass, as predicted by the QCD axion model, can be consistent with dark matter abundance in the case of first order phase transition, in which case the gravitational wave signals may be detectable by future experiments such as LISA and DECIGO.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -681,6 +737,7 @@
     "title": "Modular symmetry anomaly and non-perturbative neutrino mass terms in magnetized orbifold models",
     "abstract": "We study the modular symmetry anomaly in magnetized orbifold models. The non-perturbative effects such as D-brane instanton effects can break tree-level symmetry. We study which part of the modular symmetry is broken explicitly by Majorana mass terms with three generations of neutrinos. The modular weight of neutrino mass terms does not match with other coupling terms in tree-level Lagrangian. In addition, the Z_N symmetry of the modular flavor symmetry is broken and a certain normal subgroup of the modular flavor symmetry remains in neutrino mass terms.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -693,6 +750,7 @@
     "title": "Missing final state puzzle in the monopole-fermion scattering",
     "abstract": "It has been known that when a charged fermion scatters off a monopole, the fermion in the s-wave component must flip its chirality, i.e., fermion number violation must happen. This fact has led to a puzzle; if there are two or more flavors of massless fermions, any superposition of the fermion states cannot be the final state of the s-wave scattering as it is forbidden by conservation of the electric and flavor charges. The unitary evolution of the state vector, on the other hand, requires some interpretation of the final states. We solve the puzzle by finding new particle excitations in the monopole background, where multi-fermion operators exhibit condensation. The particles are described as excitations of closed-string configurations of the operators.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -705,6 +763,7 @@
     "title": "Replica wormholes and capacity of entanglement",
     "abstract": "近年、機械学習を用いた格子QCDの数値的研究が盛んに行われている。この講演では、以下の2つのトピックについて議論する。\n1つ目は、ゲージ対称性を保つニューラルネットを用いた自己学習ハイブリッドモンテカルロの提案である。ゲージ対称性は場の量子論の研究において極めて重要な概念であるが、ニューラルネットワークにどう組み合わせるかは不明瞭であった。\n講演者は、ゲージ対称性を保ちつつ、フェルミオンと共存できるニューラルネットワークを提案した。そのニューラルネットワークをもちいて、自己学習ハイブリッドモンテカルロを実行した結果について議論する。また格子QCDで広く使われている手法であるGradient flow との関連も議論する。\n2つ目は、量子アルゴリズムにニューラルネットを組み合わせた手法による有限温度密度相図の探索である。近年の量子コンピュータの発展により、場の量子論を研究するための量子コンピュータ向けアルゴリズムの開発が近年盛んに行われている。ここでは、有限温度・密度における量子ゲージ理論を近未来の量子デバイスで使用可能な変分法アルゴリズム(量子古典ハイブリッドアルゴリズム)を用いてシュウィンガー模型の相図を調べた結果について報告する。",
     "note": "水曜13:00開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -717,6 +776,7 @@
     "title": "Curved domain-wall fermions",
     "abstract": "We consider fermion systems on a square lattice with a mass term having a curved domain-wall. Similarly to the conventional flat domain-wall fermions, massless and chiral edge states appear on the wall. In the cases of S^1 and S^2 domain-walls embedded into flat hypercubic lattices, we find that these edge modes feel gravity through the induced Spin or Spinc connections. The gravitational effect is encoded in the Dirac eigenvalue spectrum as a gap from zero. In the standard continuum extrapolation of the square lattice, we find a good agreement with the analytic prediction in the continuum theory. We also find that the rotational symmetry of the edge modes is automatically recovered in the continuum limit.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -729,6 +789,7 @@
     "title": "機械学習を用いた格子QCDの研究",
     "abstract": "近年、機械学習を用いた格子QCDの数値的研究が盛んに行われている。この講演では、以下の2つのトピックについて議論する。\n1つ目は、ゲージ対称性を保つニューラルネットを用いた自己学習ハイブリッドモンテカルロの提案である。ゲージ対称性は場の量子論の研究において極めて重要な概念であるが、ニューラルネットワークにどう組み合わせるかは不明瞭であった。\n講演者は、ゲージ対称性を保ちつつ、フェルミオンと共存できるニューラルネットワークを提案した。そのニューラルネットワークをもちいて、自己学習ハイブリッドモンテカルロを実行した結果について議論する。また格子QCDで広く使われている手法であるGradient flow との関連も議論する。\n2つ目は、量子アルゴリズムにニューラルネットを組み合わせた手法による有限温度密度相図の探索である。近年の量子コンピュータの発展により、場の量子論を研究するための量子コンピュータ向けアルゴリズムの開発が近年盛んに行われている。ここでは、有限温度・密度における量子ゲージ理論を近未来の量子デバイスで使用可能な変分法アルゴリズム(量子古典ハイブリッドアルゴリズム)を用いてシュウィンガー模型の相図を調べた結果について報告する。",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -741,6 +802,7 @@
     "title": "Classifications of magnetized T4 and T4/Z2 orbifold models",
     "abstract": "We study constructions and classifications of three-generation models based on magnetized T4 and T4/Z2 orbifold as candidates of the compact space. We focus on chiral fermion zero-mode wave functions in the extra dimensions. Freedoms of constant gauge fields, called Scherk-Schwarz phases are taken into account. There are a number of models realizing the three-generation, corresponding to the ways in which the magnetic flux can be turned on. We classify them in a systematic manner, clarifying the relationship between different models. It also allows us to understand the patterns of flavor structure in Yukawa coupling constants. Furthermore, this analysis is an important step to construct three-generation models based on magnetized T4/Z4 orbifold compactification.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -753,6 +815,7 @@
     "title": "【大学院集中講義】量子重力と素粒子論・宇宙論",
     "abstract": "弦理論に代表される量子重力理論の検証は現代物理学における重要課題である。本講義では、「量子重力と整合的な素粒子論・宇宙論模型が満たすべき一般的性質は何か？」という問いを中心に、量子重力の現象論的側面に関する近年の進展を紹介する。また、その過程で、ブラックホールの熱力学や低エネルギー有効理論の考え方など、関連する基礎的内容も順次取り扱う。\n\nIt is an important issue how to experimentally test quantum gravity such as string theory. In this course, I will review recent developments on phenomenological aspects of quantum gravity with an emphasis on the following question: What are consistency conditions of quantum gravity and their implications for particle physics and cosmology? In this context, I will also introduce basic concepts such as black hole thermodynamics and effective field theory.",
     "note": "物理学特別講義１。8/1 14:50〜16:20, 16:40〜18:00、8/2 13:00〜14:30, 14:50〜16:20、8/12 13:00〜18:00。",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -765,6 +828,7 @@
     "title": "【教室談話会】観測的宇宙論と量子重力の交差点",
     "abstract": "観測技術の進展により、宇宙論の理解は急速に進んでいます。特に、インフレーション、暗黒物質、暗黒エネルギーなどの新たなパラダイムが実験的に検証され、その性質が徐々に明らかになっています。本講演では、このような観測的宇宙論の進展をアインシュタインの夢でもある「量子重力」の理解に繋げたい、という動機に基づいた近年の理論研究の進展を紹介します。より具体的には、インフレーションを道具として用いることで超高エネルギーの物理を探索できないか？暗黒物質の正体に量子重力から迫ることはできないか？などを議論したいと思います。",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -777,6 +841,7 @@
     "title": "N=1超対称QCDにおける超対称グラディエントフローの1ループ補正",
     "abstract": "近年，グラディエントフローという手法による繰り込み性が注目されている。フロー時間をゼロとした境界のゲージ理論をくりこむことで，フローされた場で書かれた相関関数は紫外有限になり，それによって正則化の方法によらない議論を可能としている。そのようなグラディエントフローを超対称理論へ応用することを考えたい。この講演では，4次元 N=1超対称QCDにおいて超対称グラディエントフローの紫外有限性について議論する。特に，超対称フロー方程式の逐次近似と境界の理論の摂動展開とで構成されるフロー理論の摂動論について，フロー相関関数の具体的な1ループ計算を中心に紹介する。",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -789,6 +854,7 @@
     "title": "電弱対称性の自発的破れとバリオジェネシス",
     "abstract": "電弱対称性の破れの物理によってサハロフの条件を満たす電弱バリオン数生成の実行可能なモデルと、その将来実験での検証",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -801,6 +867,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -813,6 +880,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -825,6 +893,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -837,6 +906,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -849,6 +919,7 @@
     "title": "String Lamppost Principle",
     "abstract": "量子重力のLandscapeが弦理論のLandscapeと一致するという主張をString Lamppost PrincipleあるいはString Universalityと呼ぶ。 この講演では、まずSwampland予想の導入から始めて、String Lamppost Principleをいかに説明・証明できるかを議論する。この講演は2104.05724と2110.10157に基づく。",
     "note": "14:00開始",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -861,6 +932,7 @@
     "title": "Recent new physics beyond the standard model",
     "abstract": "素粒子の出発地点となる標準模型では説明が難しいであろう最近のトピック「muon anomalous magnetic dipole moment」「B->K*mu,mu anomaly」「W boson anomaly」「dark matter」「neutrino physics」等を簡単に紹介する。その中でどういった拡張が現在知られているかを議論した後簡単なモデルを紹介する。",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -873,6 +945,7 @@
     "title": "Asymmetric SIMP dark matter",
     "abstract": "In this talk, I will show for the first time an asymmetric strongly interacting massive particles (SIMP) dark matter (DM) model, where a new vector-like fermion and a new complex scalar both having nonzero chemical potentials can be asymmetric DM particles. After the spontaneous breaking of a U(1)_D dark gauge symmetry, these two particles can have accidental Z_4 charges making them stable. By adding one more complex scalar as a mediator between the SIMP DM, the relic density of DM is determined by 3 to 2 and two-loop induced 2 to 2 annihilations in this model. On the other hand, the SIMP DM can maintain kinetic equilibrium with the thermal bath until the DM freeze-out temperature via the new gauge interaction. Interestingly, this model can have a bouncing effect on DM, whereby the DM number density rises after the chemical freeze-out of DM. With this effect, the prediction of the DM self-interacting cross section in this model can be consistent with astrophysical observations, and the ratio of the DM energy density to the baryonic matter energy density can be explained by primordial asymmetries. We also predict the DM-electron elastic scattering cross section that can be used to test this model in future projected experiments.",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -885,6 +958,7 @@
     "title": "Neutrino Masses from Generalized Symmetry Breaking",
     "abstract": "It is now understood that the concept of symmetry in quantum field theory should be vastly generalized from the ones come from a group action on fields. The generalization includes the higher-form symmetry, which acts on extended operators, and non-invertible symmetry, which does not have an inverse operation. In particular, a classical symmetry with an ABJ-anomaly with an abelian gauge group should be regarded as a non-invertible symmetry. A non-invertible symmetry of this type can naturally be broken by a dynamical monopole loop, and such an effect is non-perturbative. In this talk, I discuss the models where this mechanism gives masses to neutrinos. There are two models, one of which gives Majorana masses and the other gives Dirac masses. These models contain a $Z’$ vector boson gauging the lepton number difference $U(1)_{L_\\mu-L_\\tau}$, which is completed into a non-abelian group in the further UV. These UV models are relatively simple; e.g. the Dirac masses model only contains the standard model fermions and three right handed neutrinos as its fermion content. Since this work mainly focus on the absolute magnitude of neutrino masses, more phenological investigations are desired, e.g. about texture.",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -897,6 +971,7 @@
     "title": "Semiclassics with 't Hooft flux and confinement of 4d gauge theories via center vortices",
     "abstract": "Confinement of 4d gauge theories is usually a strong-coupling problem, and it is difficult to understand even its qualitative features. We are developing its semiclassical understanding based on the idea of volume independence or adiabatic continuity. We conjecture that the strong-coupling regime of many 4d gauge theories is continuously connected to the weak-coupling theories on small R2xT2 with the nontrivial ‘t Hooft flux. As a partial justification, we explicitly confirm that the dilute gas of center vortices can describe the fractional theta periodicity for pure YM theory and the chiral Lagrangian for QCD in this small T2 regime. We also uncover why this is possible because of the 't Hooft anomaly matching condition.",
     "note": "月曜16:00開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -909,6 +984,7 @@
     "title": "Phenomenology of lepton flavor modeling in quantum field theory",
     "abstract": "Massive neutrinos break the Standard Model (SM) definition of flavor. Neutrino experiments often rely on the definition of flavor to record neutrino events. Thus, having a complete understanding of flavor is important. Extensions to the SM suggest flavor is either a mathematical construct or an underlying Hilbert space. We investigated flavor through the time evolution of lepton family number. Our resulting expectation value distinguished between Dirac and Majorana neutrinos; it could also probe Majorana type-phases. Additionally, we included wave packet-like decoherence and found the distinguishing features remained. 2101.07751 [hep-ph], 2106.02783 [hep-ph], 2212.00142 [hep-ph].",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -921,6 +997,7 @@
     "title": "Non-invertible symmetries in axion electrodynamics",
     "abstract": "We study non-invertible global symmetries in $(3+1)$-dimensional axion electrodynamics with a massless axion and a massless photon. In addition to a previously known non-invertible 0-form shift symmetry of the axion, we find a non-invertible 1-form symmetry associated with the equation of motion for the photon. Correlation functions of non-invertible symmetry defects lead to invertible 1- and 2-form symmetry defects associated with Bianchi identities for the axion and photon. In terms of the correlation functions, we discuss several phenomena for extended objects, such as induced fractional electric charges on axionic domain walls and fractional axionic operators on intersection points of magnetic flux tubes from the viewpoint of global symmetries.",
     "note": "月曜10:00開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -933,6 +1010,7 @@
     "title": "ボルツマンとボゴリューボフ -重力的粒子生成をめぐって-",
     "abstract": "重力は自然界でもっとも弱い相互作用であるにもかかわらず、初期宇宙においてはあらゆる粒子の起源として重要な役割を果たす。暗黒物質を含むすべての粒子は、インフレーション後の宇宙において、多かれ少なかれ必ず重力的に生成され得る。この粒子生成チャンネルを調べるにあたり、ボルツマン方程式に基づくアプローチと、ボゴリューボフ変換に基づくアプローチの2つが一般に考えられてきた。前者は暗黒物質の現象論的研究に広く用いられており、後者は曲がった時空での粒子生成を記述するために開発されたものである。本講演では、一見すると全く別物の２つのアプローチが、本当に同じ物理を記述しているのか、あるいは等価な枠組みではないのか、という問いに対して、スカラー粒子の純粋な重力的生成を考えることにより議論する。",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -945,6 +1023,7 @@
     "title": "Lattice QCD studies on baryon resonances from meson-baryon scatterings",
     "abstract": "Studying hadron resonances in lattice QCD plays a very important role in understanding the exotic hadrons. We investigate baryon resonances from meson-baryon scatterings in the HAL QCD method, where we derive scattering amplitudes in lattice QCD via the interaction potentials. In this talk, we present an analysis of $\\Delta$ and $\\Omega$ baryons, both of which belong to the baryon decuplet. In our analysis, we use heavy quark masses so that $\\Delta$ as well as $\\Omega$ baryons are stable particles.",
     "note": "",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -957,6 +1036,7 @@
     "title": "Noninvertible solitonic symmetry",
     "abstract": "It has been believed for a long time that the selection rule of solitons can be characterized by the homotopy group of nonlinear sigma models. We recently found an exotic situation that does not fit in this conventional wisdom. We carefully examined the 4d CP1 sigma model, and found that the correct symmetry for solitons is given by “noninvertible symmetry”. We also discuss its potential applicability to understand the property of baryons for SO(N) QCD.",
     "note": "13:00開催",
+    "status": "確定",
     "fy": 2022
   },
   {
@@ -969,6 +1049,7 @@
     "title": "Particle physics from string compactification",
     "abstract": "超弦理論のコンパクト化から以下に素粒子物理学的性質が導かれるかの概略を説明し、最近注目を集めているmodular symmetry の意味を議論する。",
     "note": "月曜15:00開催",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -981,6 +1062,7 @@
     "title": "Relation between higher-dimensional gauge theories and gravitational waves from first-order phase transitions",
     "abstract": "高次元ゲージ理論では、細谷機構と呼ばれるゲージ対称性の自発的破れを引き起こす機構が知られている。この対称性の自発的破れが潜熱を伴う1次相転移だった場合、相転移によって重力波が誘発されることが知られており、将来実験によって観測される可能性がある。本講演では、高次元ゲージ理論と1次相転移由来の重力波の関係性について議論する。特に高次元理論に特有のコンパクトスケールに着目しながら、重力波のスペクトルとの関係性を数値計算の結果を通して示す。本講演はarXiv:2303.14192 [hep-ph]に基づく。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -993,6 +1075,7 @@
     "title": "Why monopole becomes dyon in topological insulator",
     "abstract": "トポロジカル絶縁体に磁気単極子を入れると、Witten効果によって分数電荷を帯びることが予言されている。この現象はθ項を持つMaxwell有効理論の運動方程式の解を持って説明できるが、例えば以下のような疑問に答えることはできない。1)電荷の起源は何か？(必然的にこれは電子であろうが，有効場の理論による記述では明らかでない) 2)なぜ磁気単極子が電子を捕らえるのか？3) そしてなぜその電荷が分数値になるのか？\n本研究では、素粒子論の専門家と物性理論の専門家の分野横断型の共同研究によりWitten効果の微視的な機構を明らかにし、上記の疑問に答えることを試みる。\n本発表は大阪大の青木匠門、簡直人、越野幹人，松木義幸の各氏との共同研究に基づく。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1005,6 +1088,7 @@
     "title": "相対エントロピーによる有効理論の制限",
     "abstract": "We study constraints on the effective field theory (EFT) from the relative entropy between two theories: we refer to these as target and reference theories. The consequence of the non-negativity of the relative entropy is investigated by choosing some reference theories for a given target theory involving field theories, quantum mechanical models, etc. It is found that the constraints on EFTs, e.g., the single massless scalar field with the dimension-eight operator, and SMEFT dimension-eight SU(N) gauge bosonic operators, are consistent with the positivity bounds from the unitarity and causality when the higher-derivative operators are generated by the interaction between heavy and light fields. The constraints on Einstein-Maxwell theory with higher-derivative operators from the non-negativity of relative entropy are also investigated. The constraints on such EFTs from the relative entropy hold under an assumption that perturbative corrections from the interaction involving higher-derivative operators of light fields are not dominant in the EFTs. The consequence of this study on the weak gravity conjecture and the second law of thermodynamics is also discussed。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1017,6 +1101,7 @@
     "title": "標準模型の謎と余剰次元模型",
     "abstract": "標準模型は2012年ヒッグス粒子の発見とともに大きな成功をおさめましたが、未だ説明できない現象が数多く残されています。その一つに、クォーク・レプトンは質量のみが異なり、スピンや電荷が全く同じコピーが３つ存在するという世代数問題があります。この3世代は偶然でしょうか、それとも必然でしょうか？標準模型ではなぜ3世代であるかを説明することはできません。一方で、この世代数を説明しうるのが余剰次元模型です。余剰次元模型において世代数は余剰次元の幾何と結びつきます。つまり世代数は余剰次元の幾何という物理的意味を持ちます。今回のセミナーでは一様磁場のかかったT^2/Z_N orbifold模型という余剰次元模型における世代数構造についてお話しします。",
     "note": "月曜15:00開催",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1029,6 +1114,7 @@
     "title": "Higgs Boson and Collider Signals in Gauge-Higgs Unification",
     "abstract": "ゲージ・ヒッグス統一(GHU)はゲージ階層問題を解決する可能性の一つであり、様々な側面から研究されています。私はGHUと大統一理論(GUT)を組み合わせたSO(11)ゲージ・ヒッグス大統一理論(GHGUT)を提唱して以降、GHUの研究を様々な側面から研究しています。特に最近はSO(11) GHGUTの低エネルギー有効模型と見なせるSU(3)xSO(5)xU(1) GHU模型の加速器実験などでの検証可能性についての研究を進めています。本講演では、主にGHU模型におけるヒッグスボソンの性質と将来の電子-陽電子加速器実験におけるヒッグスボソン生成過程を用いたGHU模型の検証可能性について説明したいと思います。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1041,6 +1127,7 @@
     "title": "SU(N)×U(1)ゲージ理論でのembedded stringとその応用",
     "abstract": "高エネルギースケールでの相転移によって形成される宇宙ひもは、重力波観測を通して近い将来に検証でき、BSM探索の大きな手がかりとなることが期待される。宇宙ひもには位相欠陥以外にも、真空の位相的性質から安定性が保証されていないembedded stringというものが存在する。Embedded stringの形成は、位相欠陥のように破れた対称性のみでは決まらず、一般的には模型のパラメータ値にも依存する。しかし、多くの相転移においてembedded stringの形成条件は未だ定量的に評価されていない。そこで、我々は、SU(N)×U(1)ゲージ対称性の破れで生じるembedded stringの安定性を調べ、それがNに依らずヒッグスとゲージボソンの質量比のみで決まることを明らかにした。この結果は、電弱相転移におけるZ-stringの安定性の拡張である。さらに得られた結果をいくつかの模型に適用し、embedded stringの形成に必要な条件について議論する。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1053,6 +1140,7 @@
     "title": "Interactions between several types of cosmic strings",
     "abstract": "Cosmic strings are line-like topological defects which can be formed in the early universe. In this talk, I first review basic concepts and general features of cosmic strings. Then I will explain how to evaluate interaction energies of two cosmic strings, and discuss our recent results. I also discuss phenomenological implications of our results such as the formation of the bound state of cosmic strings.",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1065,6 +1153,7 @@
     "title": "Interpolation and exponentially suppressed cosmological constant in non-supersymmetric heterotic strings with general Z_2 twists",
     "abstract": "We study d-dimensionally compactified non-supersymmetric heterotic string models, including so-called interpolating models with the arbitrary number of freely acting Z_2 twisted directions. Taking the limits of the compactified radii to zero and infinity, we show some examples of the various interpolation patterns in the 8-dimensional case. In the region where supersymmetry is asymptotically restored, we evaluate the (10-d)-dimensional one-loop cosmological constant and find out the points in the moduli space where the cosmological constant is exponentially suppressed.",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1077,6 +1166,7 @@
     "title": "原始ブラックホール観測を通じた電弱1次相転移の検証",
     "abstract": "本講演では，電弱1次相転移を検証する新しい方法である原始ブラックホール観測について議論する．電弱相転移のダイナミクスは，バリオン数非対称性問題など，素粒子標準模型では説明できない諸現象を説明する際に重要な役割を果たす可能性がある．本講演では，電弱相転移が1次相転移である可能性に注目し，電弱相転移を通じた原始ブラックホールの生成について議論する．電弱相転移由来の原始ブラックホールの質量は太陽質量の10^{-5}倍程度であり，このような原始ブラックホールはSubaru HSCなどのマイクロレンズ実験を通じて検証できる．",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1089,6 +1179,7 @@
     "title": "Gradient Flow Exact Renormalization Group for Scalar Quantum Electrodynamics and its perturbative analysis",
     "abstract": "グラディエントフロー厳密くりこみ群(GFERG)は，拡散方程式に基づく粗視化に基づいてくりこみ群の流れを定義する枠組みであり，ゲージ対称性や場の拘束条件などの標的空間の情報を保つくりこみ群の流れを定義する方法として，近年注目を集めている．\n本研究ではGFERGをスカラー量子電磁力学に適用し，そのくりこみ群の流れを摂動的に解析した．\n具体的にはまずU(1)ゲージ場，スカラー場，(反)ゴースト場，中西-Lautrup場に対してBRST不変な拡散方程式を導入し，それに基づいて(修正された)BRST変換のもとで不変なくりこみ群方程式を導出した．\nその上で，このくりこみ群方程式を結合定数の2次まで摂動的に解き，特にゲージ場の異常次元と質量項について，摂動論との整合性を議論した．",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1101,6 +1192,7 @@
     "title": "熱的暗黒物質の現象論",
     "abstract": "暗黒物質の性質、候補、探索方法などを概説する。また、近年注目を集めている軽い暗黒物質に特に着目し、その模型を例に現象論的研究を紹介する。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1113,6 +1205,7 @@
     "title": "【大学院集中講義】トポロジカルソリトンの基礎と応用 (Fundamentals and applications of topological solitons)",
     "abstract": "トポロジカルソリトンは素粒子物理学だけでなく宇宙・原子核・物性など多くの分野で頻繁に登場する。その背後には対称性・対称性の自発的破れ・トポロジーといったスケールに依らない普遍的な概念がある。本講義では場の理論に現れる多種多様なソリトンを紹介し、それらの取り扱い方について解説する。超対称ゲージ理論 / 高密度・強磁場中・高速回転下QCD / 拡張ヒッグス模型などに関連した話題も紹介する予定である。\n\nTopological solitons are important subjects not only in particle physics but also in cosmology, nuclear physics, and condensed matter physics. This is because the fundamental notion such as symmetry, spontaneous symmetry breaking, and topology are behind the topological solitons. The aim of this lecture is to introduce various topological solitons and explain how to deal with them mathematically and physically. The lecture will cover applications to supersymmetric gauge theories, dense QCD, QCD in strong magnetic fields, QCD under rotation, and extended Higgs models.",
     "note": "物理学特別講義１１。9/25 10:00〜12:00, 13:00〜14:30, 14:50〜16:20（D315）、9/26 10:00〜12:00, 13:00〜14:30、9/27 10:00〜12:00（9/26〜27はD413）。",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1125,6 +1218,7 @@
     "title": "【教室談話会】トポロジカル プランクトン？",
     "abstract": "アブストラクト：放散虫は世界中の海に生息するせいぜい1mmくらいの大きさのプランクトンです。\n放散虫は単細胞生物ですが二酸化ケイ素からなる骨格を持っていて、その骨格構造の美しさや多様さは\n研究者だけではなく多くの人を魅了しています。しかし放散虫が見つかってから百年以上経ちますが、\nなぜそのような骨格を持つに至ったのかはまだ完全には解明されていません。その答えに迫るには\n骨格構造を理解し、どのような特性・特徴があるのかを明らかにする必要があると思われます。\n本セミナーでは、これまでの研究とは全く異なるアプローチで放散虫の骨格構造の数理モデル化を\n実現する方法を紹介したいと思います。ポイントは素粒子理論物理学において深く研究されている\n超対称性とトポロジカルソリトンです。超対称性は素粒子標準模型の謎を解き明かすために考案された\n理論的可能性の一つですが、現在までのところその証拠は一切見つかっていません。しかし、超対称性\nを持つ理論は数学的にも大変美しく、仮に素粒子物理学において超対称性が見つからなかったとしても、\n他の分野への応用などで有用なはずです。今回は超対称性にインスパイアされたトポロジカルソリトン\nの理論を利用して、放散虫の骨格構造をどこまで再現できるのか、まだまだ生まれたての研究ですが、\n皆さんに現状をお伝えできればと思います。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1137,6 +1231,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1149,6 +1244,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1161,6 +1257,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1173,6 +1270,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1185,6 +1283,7 @@
     "title": "Constraints on dark matter-neutrino scattering from the Milky-Way satellites and subhalo modeling for dark acoustic oscillations",
     "abstract": "宇宙の構造形成にとって暗黒物質は必要です。また宇宙の構造の観測から暗黒物質は非相対論的であることがわかっており、暗黒物質の性質を解明する上で、この観測は重要です。暗黒物質が圧力を持った粒子と相互作用するとその圧力により重力による構造形成が抑制されるので、暗黒物質の相互作用を検証する上でも宇宙の構造の観測は重要です。特に、宇宙の小スケールの構造は比較的初期宇宙で高密度の情報を含んでおり、より弱い相互作用の検証に適しています。本研究では、天の川衛星銀河の観測から暗黒物質とニュートリノの散乱を検証します。このために、相互作用のある暗黒物質の場合の衛星銀河の性質の準解析的な計算手法を議論します。",
     "note": "水曜15:00開催",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1197,6 +1296,7 @@
     "title": "Higher-form symmetry and eigenstate thermalization hypothesis",
     "abstract": "The eigenstate thermalization hypothesis (ETH) is a successful framework that provides criteria for thermalization in isolated quantum systems. We elucidate how the presence of higher-form symmetries affects the ETH. Under reasonable assumptions, we analytically show that a p-form symmetry in a (d+1)-dimensional quantum field theory leads to the breakdown of the ETH for many nontrivial (d−p)-dimensional observables. For higher-form (i.e., p≥1) symmetry, this implies the absence of thermalization for observables that are non-local but much smaller than the whole system size. We numerically demonstrate this argument for the (2+1)-dimensional ℤ2 lattice gauge theory. While local observables such as the plaquette operator thermalize even for the mixed symmetry sector, the non-local observable exciting a magnetic dipole instead relaxes to the generalized Gibbs ensemble that takes account of the ℤ2 1-form symmetry.",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1209,6 +1309,7 @@
     "title": "Novel loop-diagrammatic approach to QCD θ parameter and application to the left-right model",
     "abstract": "When the QCD axion is absent in full theory, the strong CP problem has to be explained by an additional mechanism, e.g., the left-right symmetry. Even though tree-level QCD θ parameter is restricted by the mechanism, radiative corrections to θ are mostly generated, which leads to a dangerous neutron electric dipole moment (EDM). The ordinary method for calculating the radiative θ utilizes an equation θ= -arg det m_q^{loop} based on the chiral rotations of complex quark masses. In this paper, we point out that when full theory includes extra heavy quarks, the ordinary method is unsettled for the extra quark contributions and does not contain its full radiative corrections. We formulate a novel method to calculate the radiative corrections to θ through a direct loop-diagrammatic approach, which should be more robust than the ordinary one. As an application, we investigate the radiative θ in the minimal left-right symmetric model. We first confirm a seminal result that two-loop level radiative θ completely vanishes (corresponding to one-loop corrections to the quark mass matrices). Furthermore, we estimate the size of a non-vanishing radiative θ at three-loop level. It is found that the resultant induced neutron EDM is comparable to the current experimental bound, and the expected size is restricted by the perturbative unitarity bound in the minimal left-right model.",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1221,6 +1322,7 @@
     "title": "c=2 共形場理論における非可逆的対称性およびそのフュージョン則",
     "abstract": "近年、非可逆的対称性を系統的に構成する方法として「半空間ゲージ化」が提唱された。我々は半空間ゲージ化を用いて、c=2 bosonic torus CFTの理論空間のどこに非可逆的対称性が現れるかを調べ、フュージョン則を導いた。特に、有理共形場理論(RCFT)だけでなく、無理共形場理論(irrational CFT)においても非可逆的対称性が存在し、そこではフュージョン則が非可換になることが分かった。講演の流れは以下の通りである。 まず、半空間ゲージ化において重要な役割を果たす離散対称性のゲージ化について詳しく説明した後、半空間ゲージ化についてレビューする。次に、c=2 bosonic torus CFTにおいて非可逆的対称性が出現する点を導き、その点がRCFTかirrational CFTであるかを分類する。そして最後にフュージョン則の導出について説明し、RCFT上では可換な代数が、irrational CFT上では非可換な代数がそれぞれ得られることを示す。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1233,6 +1335,7 @@
     "title": "Asymmetric Mediator in Scotogenic Model",
     "abstract": "宇宙マイクロ波背景放射等の観測から宇宙には暗黒物質とバリオン非対称が存在し、暗黒物質とバリオンのエネルギー密度の比は概ね5:1であることが知られています。これらは標準模型では説明できない謎として盛んに議論され、標準模型を超える物理によってそれらを説明する模型が多数存在します。しかし、多くの場合は暗黒物質とバリオン非対称は独立に異なる機構によって生成されるため、両者のエネルギー密度が同じオーダーとなる必然性はありません。そこで、両者が同程度の大きさなのは２つの生成機構の間に何らかのつながりがあるためではないかという示唆のもと提案されたのが非対称暗黒物質模型です。\n本講演ではarXiv:2209.08257[hep-ph]と現在進行形の研究に基づき、ニュートリノ質量をone-loopレベルで説明するscotogenic模型をスカラー暗黒物質で拡張した模型において暗黒物質とバリオン非対称の大きさが自然と同程度になりうることを説明し、そのために必要な条件を議論します。",
     "note": "月曜15:00",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1245,6 +1348,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1257,6 +1361,7 @@
     "title": "Running into QCD axion phenomenology",
     "abstract": "In this talk, I will present my recent works on renormalization group (RG) effects in QCD axion phenomenology. First, I briefly review the canonical KSVZ/DFSZ axion models and a history of investigation of the RG corrections to the low-energy axion couplings. I then discuss in the DFSZ-type QCD axion models the impact of the RG effects on astrophysical and cosmological bounds as well as on the sensitivity of future axion helioscope experiments, showing that several axion constraints were underestimated. I also provide an approximate analytic formula for the leading contribution of those effects, which is characterized solely by the heavy Higgs mass scale and agrees with the full numerical results with a precision better than 2%. An application of our RG analysis to nucleo/electrophobic axions will be also presented.\n[Refs. 2305.11958, 2205.15326]",
     "note": "月曜15:00開催",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1269,6 +1374,7 @@
     "title": "背景磁場をもつコンパクト空間と3世代模型の探索",
     "abstract": "素粒子標準模型(以下、標準模型)は素粒子物理学史上最も成功した理論の一つであるが、2024年1月現在、レプトン・クォークにおける3世代構造の起源を未だに説明できていない。そうした起源を探るため「超弦理論」からのアプローチを想定する。超弦理論は万物の理論の最有力候補であり、10次元背景時空の下で無矛盾となる理論であることが知られている。そのため、標準模型を含む4次元有効理論を探索する際に、余剰な6次元空間が観測できない程小さくコンパクト化された状況を考える必要がある。\n本セミナー発表ではそのようなコンパクト空間として、まずは背景磁場をもつ2次元トーラスとそのオービフォールドを想定し、その時の世代数の導出について簡単に説明する。その後、背景磁場をもつ6次元トーラスとそのオービフォールドを想定し、上述の2次元幾何の場合と同様に、世代数の導出について説明する予定である。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1281,6 +1387,7 @@
     "title": "CP-like symmetry with Discrete and Continuous Groups",
     "abstract": "CP対称性の破れは標準模型の重要な特徴だが、その起源は明らかではない。標準模型の背後にフレーバー対称性などのより大きな対称性があると、その群への作用によって一般化されたCP対称性へと拡張できる。一般化されたCP変換が表現を共役表現へと写像しない時、その変換をCP-like変換と呼ぶ。CP-like変換は粒子を反粒子へと写像しないので、CP-like不変な理論はCP対称性を破っている。我々はCP-like不変な理論でCPの破れの間にある関係について調べた。また、今までは主に一般化されたCP変換は離散対称性がある理論で考えられてきたが、連続な対称性の場合についても拡張した。さらに、自発的な対称性の破れを通じてCP不変な理論からCP-like不変な理論が現れたり、その逆が起こりうることを示した。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1293,6 +1400,7 @@
     "title": "量子力学における不確定性関係の一般化とBootstrap法",
     "abstract": "量子力学においては, 不確定性関係により物理量の間に制限関係が付くことが知られている. これを応用することで単純な1次元系ではエネルギー固有値を導出できることを紹介する(bootstrap法). またbootstrap法の量子多体系への応用やその利点と困難などについても紹介する. 例えばbootstrap法は, 無限自由度系(large-N極限)の方が解析が簡単になる場合がある. またモンテカルロ法で解析が困難な符号問題がある系でもbootstrap法は機能する可能性がある. その一方で, 幾つかの本質的な困難があるのでそれらについても議論する。",
     "note": "",
+    "status": "確定",
     "fy": 2023
   },
   {
@@ -1305,6 +1413,7 @@
     "title": "Universal Bounds in ICFTs",
     "abstract": "Conformal interfaces are not well-studied except for special interfaces called topological interfaces. This lack of study is due to general interfaces breaking symmetry, where some powerful tools in CFT are not applicable. On this background, AdS/CFT can be a powerful tool. In this talk, we make use of AdS/CFT to understand universal properties of conformal interfaces in 2D. Interestingly, we show that the generalized holographic c-theorem leads to the upper bound on the entanglement between two (possibly different) systems. Moreover, we also show that the entanglement is lower bounded by the energy transmission coefficient. This has the simple but important implication that the amount of energy transmission can never exceed the amount of information transmission. Finally, we give the higher-dimensional generalization of our results. The key is that methods on the gravity side generally do not depend on dimensions, unlike QFT methods. This is another advantage of AdS/CFT to explore quantum many-body systems.",
     "note": "部屋変更: W1-B212",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1317,6 +1426,7 @@
     "title": "Selection Rules Revisited",
     "abstract": "Selection rules are one of the most basic manifestations of symmetry in a quantum mechanical system. Standard selection rules are useful for proving the vanishing of certain scattering amplitudes to all orders in perturbation theory. However, there are also examples of scattering amplitudes that vanish at low orders in perturbation theory, but are non-zero at higher orders. In this talk I will introduce a generalized notion of selection rules that can account for such phenomenon. These selection rules do not have an underlying symmetry explanation in field theory, but they do have one in string theory.",
     "note": "部屋変更: W1-A711",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1329,6 +1439,7 @@
     "title": "Kaluza-Klein Schwinger effect",
     "abstract": "コンパクト化された余剰空間を持つ高次元時空模型は、超弦理論をはじめとする素粒子標準理論を超える枠組みで重要な役割を果たす。高次元ゲージ理論におけるゲージ場の余剰空間成分は４次元有効理論において比較的軽いスカラー場として振る舞うため、例えば宇宙初期の加速膨張期であるインフレーションの起源となることが知られている。\n本講演では上述のゲージ場の余剰空間成分が時間変化することに伴って非摂動的にKaluza-Klein(KK)粒子を生成する可能性を議論する。ゲージ場の余剰空間が時間変化することは、物理的には余剰空間方向に電場が生じていると解釈される。一般に強電場中の場の量子論において、荷電粒子反粒子対が非摂動的に生成されること(Schwinger効果)が知られているが、それと同様の理由で荷電KK粒子も非摂動的に生成されることを示す。特に、電場の持つエネルギーがKKスケールより十分小さい場合にも上記の現象が起こることを示し、「低エネルギー有効理論」の有効性について再考する。また時間が許せば背景磁場を持つトーラス型余剰空間模型の場合について異なる振る舞いが見られることも議論する。",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1341,6 +1452,7 @@
     "title": "Neutrino zeromodes on electroweak strings in light of topological insulators",
     "abstract": "It is known that SU(2)xU(1) electroweak theory gives a non-trivial soliton solution called Z-string. Because it is an unstable solution in the SM, it is considered that it does not play any role in cosmology and phenomenology. On the other hand, since it couples to SM fermions inevitably, fermion zeromodes appear on the string as zero-energy solutions of Dirac equations. In this talk, we examine zeromodes coming from neutrino fields on the Z-string and their effect on the stability of the string in the SM and its extensions. We propose using topological invariants constructed from the momentum (and real) space topology of Green's functions, often used for investigating edge modes in condensed matter physics. We analyze the SM and then examine type-I and type-II seesaw models as well as their hybrid. Based on this analysis, we also comment on proposals in the literature to stabilize the Z-string.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1353,6 +1465,7 @@
     "title": "Constraints on the topology of Type IIB string theory",
     "abstract": "We discuss some topological constraints on Type IIB string theory that cannot be described by elementary characteristic classes. Anomaly cancellation of the worldvolume theory of a D3-brane requires a shifted Dirac quantization condition of the Ramond-Ramond 5-form flux. However, the required shift is sometimes inconsistent depending on the topology of spacetime backgrounds. The obstruction to the existence of a shifted quantization is described by a degree-6 cohomology class whose definition involves spin structure of spacetime manifolds. The cohomology class is interpreted as a background D3-charge, and the Gauss law constraint requires inclusion of additional D3-branes to cancel it.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1365,6 +1478,7 @@
     "title": "Recent Belle ll Excess & Muon g-2 Illuminating Light Dark Matter with Higgs Portal",
     "abstract": "The Belle II collaboration recently announced that they observed the B→ Kνν decay process for the first time. However, their result encounters a 2.7σ deviation from the Standard Model calculation. Additionally, Fermilab released new data on muon g -2 away from the SM expectation of 5.1σ. In this talk, I will discuss the simplest UV-complete U(1)Lμ−Lτ-charged complex scalar dark matter model. Thanks to the light dark Higgs boson and light dark photon in this model, I can explain the observed relic density of dark matter and the results reported by both Belle II and Fermilab experiments simultaneously. As a byproduct, the Hubble tension can be alleviated.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1377,6 +1491,7 @@
     "title": "Study of gapped phases of 4d gauge theories using temporal gauging of the ℤN 1-form symmetry",
     "abstract": "To study gapped phases of 4d gauge theories, we introduce the temporal gauging of ZN 1-form symmetry in 4d quantum field theories (QFTs), thereby defining effective 3d QFTs with ZeN ×ZN 1-form symmetry. In this way, spatial fundamental Wilson and ’t Hooft loops are simultaneously genuine line operators. Assuming a mass gap and Lorentz invariant vacuum of the 4d QFT, the ZeN × ZN symmetry must be spontaneously broken to an order-N subgroup H, and we can classify the 4d gapped phases by specifying H. This establishes the 1-to-1 correspondence between the two classification schemes for gapped phases of 4d gauge theories: one is the conventional Wilson-’t Hooft classification, and the other is the modern classification using the spontaneous breaking of 4d 1-form symmetry enriched with symmetry-protected topological states.",
     "note": "水曜13:00開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1389,6 +1504,7 @@
     "title": "Conformal field theory with composite defect",
     "abstract": "We explore higher-dimensional conformal field theories (CFTs) in the presence of a conformal defect that itself hosts another sub-dimensional defect. We refer to this new kind of conformal defect as the composite defect. We elaborate on the various conformal properties of the composite defect CFTs, including correlation functions, operator expansions, and conformal block expansions. We also present some concrete models which realize composite defect CFTs, and discuss RG flows between the conformal fixed points with composite defects.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1401,6 +1517,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1413,6 +1530,7 @@
     "title": "Pseudo NG bosons from finite modular symmetry and radiative stabilization",
     "abstract": "In this talk, I argue that the modulus field of the finite modular symmetry can be stabilized by the Coleman-Weinberg (CW) potential due to a modulus coupling to a heavy mass term, such as the vector-like quark masses in the KSVZ axion model and Majorana mass of the type-I seesaw mechanism for the light neutrinos. As a result of this stabilization, the modulus is stabilized at a point where the residual ZN symmetry is approximately unbroken. Interestingly, this ZN symmetry has an accidental U(1) symmetry, and thus the axionic component of the modulus becomes a pseudo NG boson.\nI will show two simple scenarios which are mostly the KSVZ axion and type-I seesaw model. For the former, I will discuss its consequence to the strong CP problem, and majoron contributions to dark matter and radiation in the latter scenario. This talk is based on 2402.02071 and 2405.03996.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1425,6 +1543,7 @@
     "title": "３次元巻き付き数の格子近似計算手法について",
     "abstract": "３次元の巻き付き数 W は，向き付けのある閉じた３次元空間 M からユニタリ行列 U(N) への連続写像 g: M \\to U(N) に対して定義される整数値である．３次元巻き付き数 W は整数値であり g の連続変形に対して不変であり，空間 M の離散点集合上のマップ g の情報のみを用いて，M 全体のマップの情報をある程度落としたとしても，W を効率良く計算する手法が存在すると期待できる．本講演では，M の離散点において行列 g を対角化することにより３次元巻き付き数を計算する手法 [1] について報告する．本手法における計算量は離散点の数のオーダーである．\n公式の導出において，Gawedzki=ReisによるWZ項の局所表示 [2] を用いる．講演は板書で行う．\n[1] Ken Shiozaki, A discrete formulation for three-dimensional winding number, arXiv:2403.05291.\n[2] K. Gawedzki and N. Reis, WZW branes and gerbes, Reviews in Mathematical Physics 14, 1281 (2002).",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1437,6 +1556,7 @@
     "title": "Black Hole Information Paradox, Eigenstate Theremalization and Non-Local Shell Operator",
     "abstract": "In this talk, technically we focus on the correlation functions of non-local thin-shell operators, which are holographically represented by homogeneous, thin interfaces of dust particles. Ideologically, I will present the motivations from Black hole information paradox, Eigenstate Thermalization Hypothethis (ETH) and Non-local Operators. Employing the monodromy method, the Virasoro vacuum block and its closed form monodromy equation will be presented. Although the full analytical solutions to the monodromy equation remain difficult, we can circuvment this problem by focusing on the level of differential equations and perturbative limits/solutions. Finally, I will present a \"prove\" of a new (semi-classical) AdS/CFT dictionary. The talk is based on 2404.11423.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1449,6 +1569,7 @@
     "title": "Phenomenology of Composite Asymmetric Dark Matter with a Dark Photon Portal",
     "abstract": "Composite asymmetric dark matter (ADM) is the framework that naturally explains the coincidence of the baryon density and the dark matter density of the Universe. We introduce a portal interaction sharing particle-antiparticle asymmetries in the Standard Model and dark sectors. A dark photon mixing with our photon is also introduced as a low energy portal interaction for the entropy transfer at the late time of the Universe. These portal interactions play important roles in exploring the dark sector in this model. The dark hadrons are produced via the dark photon at the collider experiments and leave the visible decay signals. In particular, for a specific mass spectrum, we can explore the composite ADM at the long-lived particle searches at the forward-detector experiments such as FASER and FACET and the beam-dump experiments such as DarkQuest. The kinetic mixing of order of 10^-3 — 10^-5 can be explored by the forward-detector experiments on the long-lived dark hadrons, which is compatible with the direct searches of visible decay of dark photon. Through the portal interaction sharing particle antiparticle asymmetries, dark matter particles, which are dark sector counterparts of baryons, can decay into antineutrinos and dark-sector counterparts of mesons (dark mesons) or dark photon. Subsequent cascade decays of the dark mesons and the dark photon can also provide electromagnetic fluxes at late times of the Universe. We derive constraints on the timescale of dark matter decay in the composite ADM scenario from the astrophysical observations of the positron, electron, and gamma-ray fluxes. The constraints from cosmic-ray positron measurements by AMS-02 are the most stringent at 2 GeV: a lifetime should be larger than the order of 10^{26} s, corresponding to the cutoff scale of the portal interaction of about 10^8—10^9 GeV.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1461,6 +1582,7 @@
     "title": "Loop induced H±W±Z vertex in the most general two Higgs doublet model with CP violation",
     "abstract": "The two Higgs doublet model, which can serve enough CP violation and first order electroweak phase transition, is often introduced to realize electroweak baryogenesis. If CP symmetry is violated in the two Higgs doublet model, it does not have custodial symmetry, which is remnant of global symmetry of SU(2)L × SU(2)R. It has been known that H±W±Z vertex is induced at the loop level due to the violation of custodial symmetry. As a consequence of breaking CP and custodial symmetry, we study loop-induced H± -> W±Z decay in the most general CP violating two Higgs doublet model.\nIn this talk, I discuss the relation between violations of CP and custodial symmetry and the H±W±Z vertex, and show its sensitivities to these symmetry violation. I also show impacts of the H± -> W±Z decay on future colliders.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1473,6 +1595,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1485,6 +1608,7 @@
     "title": "Dimensionally Reducing Generalized Symmetries from (3+1)-Dimensions",
     "abstract": "Recently there has been a renewed interest in the subject of novel types of symmetries, now known as generalized symmetries. An interesting question is what happens to these more general symmetry structures upon compactification to lower dimensions. In this talk, we shall explore this in the context of the compactification of 4d N=1 SCFTs to 2d on spheres.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1497,6 +1621,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1509,6 +1634,7 @@
     "title": "Cosmological collider and recent development",
     "abstract": "The correlation functions of the primordial cosmological perturbations contain robust information of the early universe. The typical examples are two-point correlations of curvature and tensor perturbations which provide strong restrictions on the form of inflaton scalar potential. Recently, it has been clear that higher order correlation functions or non-Gaussianity of the perturbations can contain several information such as mass and spin of heavy massive particles with a specific oscillation signal. In particular, the particle mass to be detected can be as large as the Hubble scale during inflation, a very high scale that cannot be reached with ground-based experiments. This research direction exploring a new particle by using non-Gaussianity is known as the cosmological collider program and has been intensively studied so far to apply this technique for search beyond the standard model. In this talk, I will give an overview of the cosmological collider and recent development including my works.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1521,6 +1647,7 @@
     "title": "Low energy limit from high energy expansion in mass gapped theory",
     "abstract": "I present a method to extract the low energy behavior of physical observables from their high energy expansions, systematically calculable via the operator product expansion (OPE), in asymptotically free and mass-gapped theories. By applying the inverse Laplace transform to correlation functions, their analytic structure is modified such that low-energy information connects with high energy expansions. Furthermore, this transformation alleviates the renormalon problem, enabling a more straightforward application of the OPE compared to the OPE before the transformation. In the two dimensional O(N) nonlinear σ model, which serves as a first testing ground, I demonstrate that the low energy limit of correlation functions can be accurately extracted using the OPE.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1533,6 +1660,7 @@
     "title": "On the quadratic equations for detecting duality symmetries of $c=2$ compact boson CFTs",
     "abstract": "Recently, a lot of researchers have explored generalized symmetries of many kinds of quantum field theories. Among them, we will talk about how to construct some families of duality symmetries of some conformal field theories (CFT), known as the categorical symmetries built by using the T-duality and half-space gauging. The kind of CFTs we will focus on is compact boson CFT with the central charge 2, considering taking orbifold (gauging) of diagonal subgroups of $U(1)^4$. In this set up, we find quadratic equations whose solutions correspond to duality defects, which implies that we can explore the duality symmetries of such CFTs finding solutions of the equations. We will also talk about some brief example of defects that can be found by the equations. This is based on my upcoming paper.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1545,6 +1673,7 @@
     "title": "Symmetries from Geometry",
     "abstract": "Many quantum field theories (QFTs) admit extra-dimensional constructions in string theory. The generalized global symmetries of such QFTs can then be derived directly from the extra-dimensional setup, bypassing many complicated aspects of QFT engineering. For example, the symmetry operators are constructed from membranes and the topological field theories organizing the symmetry structures follow by integrating out some of the extra dimensions. In this class of theories, the former streamlines the construction of non-invertible symmetry operators, while the latter unifies many different approaches to symmetry theories. We discuss old and recent developments in this program, and give examples.",
     "note": "水曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1557,6 +1686,7 @@
     "title": "Bridging two semiclassical confinement mechanisms: monopole and center vortex",
     "abstract": "The two leading scenarios for quark confinement are the monopole and center-vortex mechanisms. These are realized within weakly coupled semiclassical frameworks: 2d center-vortex semiclassics and 3d monopole semiclassics. In this presentation, we will bridge these two approaches, providing a unified perspective on the dynamics of quark confinement. The connection between 3d monopoles and 2d center vortices will be discussed. Additionally, we will also explore how the 3d/2d semiclassics work in the N=1 super-Yang-Mills theory.",
     "note": "木曜10:00開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1569,6 +1699,7 @@
     "title": "Computation of Orbifold Index by Fixed Point Theorems",
     "abstract": "We investigate the independent chiral zero modes on the orbifolds from fixed point theorems. The required information for this calculation includes the fixed points of the orbifold and the manner in which the spatial symmetries act on these points, unlike previous studies that necessitated the calculation of zero modes. Since the fixed point theorems can be applied to any fermionic theory on any orbifold, it allows us to determine the index even on orbifolds where the calculation of zero modes is challenging or in the presence of non-trivial gauge configurations. We compute the indices on the T2 and T4 orbifolds as examples. Furthermore, we also attempt to compute the indices on a Coxeter orbifold related to the D4 lattice.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1581,6 +1712,7 @@
     "title": "【素粒子理論・実験合同セミナー】The Many Miracles of Dark Matter",
     "abstract": "I will discuss several well motivated dark matter candidates that naturally predict the right dark matter abundance (as in \"WIMP miracle”) as well as the means of their detection, including astronomical observations with existing and future instruments, such as Fermi, COSI, CTA, etc.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1593,6 +1725,7 @@
     "title": "Representation Theory for Excitations",
     "abstract": "I will talk about the representation theory that governs excitations in a specified phase with a specified microscopic (generalized) symmetry. The talk will focus on solitons in 1+1 dimensions, where solitons and perturbative excitations can be in a same multiplet acted by non-invertible symmetry, but can potentially be applied in a broader context.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1605,6 +1738,7 @@
     "title": "Multi-invariants and bulk replica symmetry",
     "abstract": "We analyze the question of replica symmetry in the bulk for multi-partite entanglement measures in the vacuum state of two dimensional holographic CFTs. We first define a class of multi-partite local unitary invariants, multi-invariants, with a given replica symmetry that acts freely and transitively on the replicas. We look for a subclass of measures such that the dual bulk geometry also preserves replica symmetry. Making extensive use of the theory of Kleinian groups (subgroups of the isometries of Euclidean AdS3) we obtain the most general solution to this problem. Orbifolding the bulk solution with the replica symmetry results in a bulk geometry with a network of conical singularities. Our approach makes it clear that there are infinitely many infinitely large families of multi-invariants such that each family evaluates identically on the holographic state. Geometrically, these are equalities involving volumes of handlebodies, possibly of different genus, at particular points in the moduli space. In certain cases, we check our bulk computation with an explicit calculation in the CFT.",
     "note": "時間・教室変更 (14:00〜, W1-A711)",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1617,6 +1751,7 @@
     "title": "Investigating 9d/8d non-supersymmetric branes and theories from supersymmetric heterotic strings",
     "abstract": "It is well known that there are two heterotic strings with spacetime supersymmetry(SUSY) in 10 dimensions : the E8×E8 theory and the SO(32) theory. Without spacetime SUSY, it is also classically known that there are more heterotic strings even in 10 dimensions; especially the non-SUSY E8 theory. This theory can be obtained from the SUSY E8×E8 theory by the method called asymmetric orbifolding.\nWe applied this orbifolding method combined with the folding of Dynkin diagrams to 9d/8d SUSY heterotic strings, and obtained many new non-SUSY heterotic strings in these dimensions. We provide a list of their gauge groups and matter contents, and all of them contain tachyon. This talk is based on the joint work with Yuta Hamada [arXiv:2409.04770, hep-th].",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1629,6 +1764,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1641,6 +1777,7 @@
     "title": "Measuring the EDM of a fast decaying particle",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1653,6 +1790,7 @@
     "title": "Classification of fermionic and parafermionic CFTs in two dimensions",
     "abstract": "We investigate two-dimensional conformal field theories (CFTs) with affine su(2) and su(3) algebra symmetry. Their bosonic modular-invariant partition functions have been fully classified based on the ADE classification. In this work, we extend the classification to include fermionic and parafermionic CFTs with the same affine symmetries, utilizing techniques of fermionization and parafermionization. We find that the fermionic and parafermionic su(2) models are related to non-simply laced Dynkin diagrams. We also discuss an alternative way of classification using 3d topological field theories.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1665,6 +1803,7 @@
     "title": "Holography for the IKKT matrix model",
     "abstract": "A particularly interesting corner of holographic dualities is the correspondence between type II strings on near-horizon Dp branes geometries and d = p+1 dimensional super Yang-Mills theories with sixteen supercharges. For the extremal case p=-1, this suggests a holographic duality for the large N limit of the IKKT matrix model. Despite intriguing and highly non-trivial results in the IKKT model, this duality has so far remained largely unexplored. In the bulk, the dual D(-1)-instanton background corresponds to a half-supersymmetric solution of Euclidean IIB supergravity with flat metric and non-trivial dilaton/axion profile. In this talk, I will explain how to construct a one-dimensional supergravity theory which describes the full non-linear dynamics of the lowest Kaluza-Klein fluctuations around the D-instanton background. This theory provides a powerful tool to study the holographic duality involving the IKKT model and its deformations. I will in particular discuss the structure of the BPS multiplet of gauge invariant operators in the IKKT model that is dual to the one-dimensional supergravity multiplet.",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1677,6 +1816,7 @@
     "title": "Black hole interior from pseudo entropy",
     "abstract": "We study pseudo entropy, a generalization of von Neumann (entanglement) entropy to the (reduced) transition matrix, as a holographic probe of the black hole interior. We consider two setups where the holographic screen is located at (1) the asymptotic boundary (i.e., the conventional setup in AdS/CFT) and (2) inside the black hole. For setup (1), the pseudo entropy for certain subsystems corresponds to the so-called timelike entanglement. We propose that timelike entanglement serves as a direct probe of the black hole singularity. For setup (2), we observe that the pseudo entropy can significantly exceed the black hole entropy in general dimensions. We discuss possible connections to the non-isometric nature of the black hole interior, tensor networks, and $T\\overline{T}$-deformation.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1689,6 +1829,7 @@
     "title": "6d/5d gauge theories from web diagrams",
     "abstract": "5-brane web diagrams are a powerful tool to study 5d theories and also 6d theories compactified on a circle. Gluing three or four 5-brane web diagrams may yield a new type of web diagrams which are expected to describe a larger class of 6d/5d theories. In this talk, we construct web diagrams with trivalent or quadrivalent gluing which describe 5d theories obtained from circle compactifications of 6d gauge theories with exceptional gauge groups. We also propose web diagrams with trivalent gluing which describe 5d theories associated with 6d SO(12) gauge theories with spinor matter. A nice feature of the web diagrams is that it is possible to compute the partition functions of the 5d theories described by the web diagrams by using the topological vertex formalism.",
     "note": "火曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1701,6 +1842,7 @@
     "title": "Pushing the S-matrix bootstrap",
     "abstract": "First introduced in the 60s, positivity bounds for S-matrices have undergone a revival in the past few years, with systematic implementations that improve by the day. Among the recent results are sharp bounds on the EFTs of various gauge and gravitational theories. A common feature of the resulting exclusion regions, however, is that they tend to be saturated by S-matrices that are physically not that interesting. In this talk, I will discuss what assumptions can take us beyond this paradigm. After a brief recap on the subject, I will describe how positivity bounds define a bootstrap problem closely analogous to the well-known conformal bootstrap. This analogy will motivate new assumptions, which we will then apply to large N confining gauge theories and to weakly-coupled completions of 10d supergravity. I will explain how this refinement leads to peculiar solutions which are, respectively, surprisingly close to real-world QCD and tree-level string theory.",
     "note": "",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1713,6 +1855,7 @@
     "title": "Probing pseudo-Nambu-Goldstone dark matter evading direct detection bounds",
     "abstract": "Dark matter direct detection experiments impose strong constraints on thermal dark matter models. If one still believes in thermal dark matter scenarios, a mechanism that naturally evades these strong constraints is required. Pseudo-Nambu-Goldstone dark matter is one such candidate because its scattering amplitude with a nucleon is highly suppressed by momentum transfer in the non-relativistic regime. Starting from the simplest model, we explore further extensions that address certain theoretical shortcomings of the basic framework. Additionally, we highlight a potential signature of pseudo-Nambu-Goldstone dark matter that could be observed if it is boosted by mechanisms such as semi-annihilations or self-annihilations of additional heavy stable particles.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2024
   },
   {
@@ -1725,6 +1868,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1737,6 +1881,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1749,6 +1894,7 @@
     "title": "On dimensions of (2+1)D abelian bosonic topological systems on unoriented manifolds",
     "abstract": "Topological Quantum Field Theory (TQFT) is a type of Quantum Field Theory (QFT) that is independent of the metric of the spacetime manifold. One interesting aspect of TQFT is that it is rigorously defined by Atiyah's axioms. However, it is not well understood how to handle cases where the spacetime manifold is unoriented, since Atiyah's axioms assume the orientability of spacetime. In this talk, I will discuss one of the main results of [arxiv:2502.13532], where we proved that, for any unoriented surface, we can assign Hilbert spaces compatibly in abelian bosonic systems.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1761,6 +1907,7 @@
     "title": "The effective potential of a Yukawa model in the large $N$ with or without a cutoff",
     "abstract": "The effective potential of the $\\mathbf{Z}_2$ invariant Yukawa model is calculated in the limit of a large number of fermions with a UV cutoff $\\Lambda$. There is an upper limit to $\\Lambda$ beyond which the effective potential is unstable. Though the result may be known to many in the audience, allow me to share what I have learned from a simple calculation.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1773,6 +1920,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1785,6 +1933,7 @@
     "title": "K-theoretic computation of the Atiyah(-Patodi)-Singer index of lattice Dirac operators",
     "abstract": "We show that the Wilson Dirac operator in lattice gauge theory can be identified as a mathematical object in K-theory and that its associated spectral flow is equal to the index. In comparison to the standard lattice Dirac operator index, our formulation does not require the Ginsparg-Wilson relation and has broader applicability to systems with boundaries and to the mod-two version of the indices in general dimensions. We numerically verify that the K and KO group formulas reproduce the known index theorems in continuum theory. We examine the Atiyah-Singer index on a flat two-dimensional torus and, for the first time, demonstrate that the Atiyah-Patodi-Singer index with nontrivial curved boundaries, as well as the mod-two versions, can be computed on a lattice.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1797,6 +1946,7 @@
     "title": "Explosive production of Higgs particles and implications for heavy dark matter",
     "abstract": "In this talk, we propose a new Higgs-portal dark matter scenario considering the Higgsplosion effect, which is a hypothesis of the significant production rate of high multiplicity of Higgs particles at high $\\sqrt{s}$. Our scenario allows heavy Higgs-portal dark matter of $m_\\chi\\gtrsim{\\cal O}(1)$~TeV, while the typical scenario indicates the order of ${\\cal O}(10-100)$~GeV. We show that the multiplicity can be as large as ${\\cal O}(200)$ for the parameters of the Standard Model Higgs, independently of the kinematics of the particle production process. Our result is applicable to a wider class of models with other scalar fields, opening a new window for heavy DM.",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1809,6 +1959,7 @@
     "title": "Quantum resources in critical quantum spin chains",
     "abstract": "This seminar explores the universal behavior of quantum resources in many-body systems through the lens of conformal field theory (CFT). The first part is devoted to entanglement—a fundamental resource for quantum communication. While entanglement properties are well-characterized in equilibrium, we investigate its behavior in non-equilibrium systems. We demonstrate how boundary CFT describes critical states under measurement and decoherence processes, with particular focus on entanglement swapping: the generation of entanglement solely through Bell-state measurements [1]. The second part addresses nonstabilizerness (quantum magic), an increasingly recognized essential resource for universal quantum computation. We introduce the stabilizer Rényi entropy (SRE) as a computationally tractable measure of nonstabilizerness and explain recent numerical observations of its universal behavior in critical quantum spin chains. Our recent work reveals the origin of this universality through boundary CFT calculations of the SRE, establishing a field-theoretical framework that illuminates the universal behaviors of nonstabilizerness in quantum many-body systems [2].\n\n[1] M. Hoshino, M. Oshikawa, Y. Ashida, arXiv:2406.12377\n\n[2] M. Hoshino, M. Oshikawa, Y. Ashida, arXiv:2503.13599",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1821,6 +1972,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1833,6 +1985,7 @@
     "title": "Lattice gradient flows (de-)stabilizing topological sectors and an application",
     "abstract": "We investigate the stability of the topological charge under gradient flow, taking the admissibility condition into account. For SU(2) lattice gauge theory with the Wilson action at $\\beta = 2.45$ on a $12^4$ lattice, we numerically demonstrate that gradient flows with the Iwasaki and DBW2 gauge actions significantly stabilize the topological sectors. These flows exhibit qualitatively different behavior compared to those with the Wilson and tree-level Symanzik actions. This behavior is closely related to the stability of the one-instanton configuration, which depends on the choice of the flow action. Furthermore, our results suggest a rapid convergence of the topological charge in lattice simulations, which is advantageous in various applications. One such example is the computation of the ’t Hooft loop on the lattice, which will be discussed if time permits.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1845,6 +1998,7 @@
     "title": "A New Measure of Genuine Multipartite Entanglement",
     "abstract": "In this talk, I will introduce ``Latent entropy\" (L-entropy) as a novel measure to characterize genuine multipartite entanglement in pure states, applicable to quantum systems with both finite and infinite degrees of freedom. This measure, derived from an upper bound on reflected entropy, attains its maximum for three-party GHZ states and $n=4,5$-party $2$-uniform states. I will also show the generalization of this measure for higher party states. Furthermore, I will discuss an analogue of the Page curve in multiboundary wormholes. If time permits, I will show the behaviour of multipartite entanglement in random states.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1855,8 +2009,9 @@
     "speaker": "Hiroyasu Tajima",
     "affiliation": "Kyushu University",
     "title": "Recent Progress in the Resource Theory of Asymmetry",
-    "abstract": "Symmetry is now one of the most important guiding principles in modern physics. In recent years, the resource theory of asymmetry (RTA) has been actively explored as a framework for understanding the role of symmetry from a resource-theoretic perspective. Despite its promise, the impact of RTA has long been limited by several unresolved foundational issues. Chief among them is the absence—except for the groups U(1) [1-3] and Z_2 [1]—of a complete measure, a resource monotone that fully characterises i.i.d. state transformations. Just as entanglement entropy plays a central role in entanglement theory, identifying the complete measure is a primary goal in any resource theory.\n\nVery recently, this problem has been solved for all compact Lie groups [4] and for all finite groups [5]. Furthermore, the more demanding non-i.i.d. conversion problem has been settled for the U(1) case [6]. In this talk, I will survey these advances, beginning with the foundations of resource theories. I will also discuss several applications of the RTA, focusing on unified constraints that span multiple areas of physics imposed by RTA [7-9].\n\n[1]G. Gour and R. W. Spekkens, New Journal of Physics 10, 033023 (2008).\n[2]I. Marvian, Nat. Comm. 11, 25 (2020).\n[3]I. Marvian, Phys. Rev. Lett. 129, 190502 (2022).\n[4]K. Yamaguchi, Y. Mitsuhashi, T. Shitara, H. Tajima arXiv:2411.04766 (2024).\n[5]T. Shitara, Y. Mitsuhashi, H. Tajima, arXiv:2312.15758 (2023).\n[6]K. Yamaguchi and H. Tajima, Phys. Rev. Lett. 131, 200203 (2023)\n[7]H. Tajima, N. Shiraishi, K. Saito, Phys. Rev. Lett. 121, 110403 (2018)\n[8]H. Tajima, R. Takagi, Y. Kuramopchi, arXiv:2206.11086 (2022)\n[9]H. Tajima, R. Takagi, Phys. Rev. Lett. 134, 170201 (2025)",
+    "abstract": "Symmetry is now one of the most important guiding principles in modern physics. In recent years, the resource theory of asymmetry (RTA) has been actively explored as a framework for understanding the role of symmetry from a resource-theoretic perspective. Despite its promise, the impact of RTA has long been limited by several unresolved foundational issues. Chief among them is the absence—except for the groups U(1) [1-3] and Z_2 [1]—of a complete measure, a resource monotone that fully characterises i.i.d. state transformations. Just as entanglement entropy plays a central role in entanglement theory, identifying the complete measure is a primary goal in any resource theory.\nVery recently, this problem has been solved for all compact Lie groups [4] and for all finite groups [5]. Furthermore, the more demanding non-i.i.d. conversion problem has been settled for the U(1) case [6]. In this talk, I will survey these advances, beginning with the foundations of resource theories. I will also discuss several applications of the RTA, focusing on unified constraints that span multiple areas of physics imposed by RTA [7-9].\n[1]G. Gour and R. W. Spekkens, New Journal of Physics 10, 033023 (2008).\n[2]I. Marvian, Nat. Comm. 11, 25 (2020).\n[3]I. Marvian, Phys. Rev. Lett. 129, 190502 (2022).\n[4]K. Yamaguchi, Y. Mitsuhashi, T. Shitara, H. Tajima arXiv:2411.04766 (2024).\n[5]T. Shitara, Y. Mitsuhashi, H. Tajima, arXiv:2312.15758 (2023).\n[6]K. Yamaguchi and H. Tajima, Phys. Rev. Lett. 131, 200203 (2023)\n[7]H. Tajima, N. Shiraishi, K. Saito, Phys. Rev. Lett. 121, 110403 (2018)\n[8]H. Tajima, R. Takagi, Y. Kuramopchi, arXiv:2206.11086 (2022)\n[9]H. Tajima, R. Takagi, Phys. Rev. Lett. 134, 170201 (2025)",
     "note": "木曜15:00開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1869,6 +2024,7 @@
     "title": "Foliated-exotic duality in fractonic QFTs",
     "abstract": "Fractonic quantum field theory (QFT) is a non-relativistic QFT characterized by subsystem symmetry, a type of generalized global symmetry. Two continuum descriptions of fractonic QFT have been proposed: exotic (tensor gauge) QFT and foliated QFT. We find exact correspondences between the tensor gauge fields in exotic QFT and the foliated gauge fields in foliated QFT, and we establish an example of duality between these two types of fractonic QFTs. We refer to this as the foliated-exotic duality. This duality provides a powerful tool for analyzing fractonic QFTs. By combining it with the anomaly inflow mechanism for subsystem symmetry, we can construct previously unknown foliated descriptions of fractonic QFTs that are equivalent to the known exotic QFTs.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1881,6 +2037,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1893,6 +2050,7 @@
     "title": "2d Cardy-Rabinovici model with the modified Villain lattice: Exact dualities and symmetries",
     "abstract": "The Cardy-Rabinovici model is a toy model of the lattice U(1) gauge theories to study various oblique confinement states associated with the nonzero θ angles. We reformulate the 2d version of this model using the modified Villain lattice formalism, and we establish the exact θ periodicity for the Witten effect and the strong-weak duality at the finite lattice spacings. We then study the phase structure of this model based on the duality, symmetry and anomaly, and the perturbative renormalization group.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1903,8 +2061,9 @@
     "speaker": "Mariko Kikuchi",
     "affiliation": "Saga University",
     "title": "Process renormalization scheme of two Higgs doublet models for future precision measurements",
-    "abstract": "Precise theoretical predictions for Higgs observables are essential, especially considering upcoming precision measurements at the HL-LHC and future lepton colliders.\nIn extended Higgs models such as Two Higgs Doublet Models (2HDMs), radiative corrections must be carefully handled when evaluating deviations from Standard Model (SM) predictions.\nThe properties of the 125 GeV Higgs boson (h) are modified at tree level by Higgs mixing, with the mixing angle characterizing the “alignmentness” of the Higgs sector.\nHowever, the conventional definition of alignment via mixing angles becomes ambiguous due to radiative corrections.\nWe propose a renormalization scheme where “alignmentness” is defined through physical observables, using the processes h→Zττ and h→ττ to determine counterterms.\nIn this scheme, deviations in the Higgs decay rates can be consistently described by mixing parameters even at next-to-leading order (NLO).\nWe also compare our scheme with the conventional one and show that the results calculated by the new scheme are more closely aligned with tree-level expectations.\nThis talk is based on the paper [arXiv:2411.18859 [hep-ph]].",
+    "abstract": "Precise theoretical predictions for Higgs observables are essential, especially considering upcoming precision measurements at the HL-LHC and future lepton colliders. In extended Higgs models such as Two Higgs Doublet Models (2HDMs), radiative corrections must be carefully handled when evaluating deviations from Standard Model (SM) predictions. The properties of the 125 GeV Higgs boson (h) are modified at tree level by Higgs mixing, with the mixing angle characterizing the “alignmentness” of the Higgs sector. However, the conventional definition of alignment via mixing angles becomes ambiguous due to radiative corrections. We propose a renormalization scheme where “alignmentness” is defined through physical observables, using the processes h→Zττ and h→ττ to determine counterterms. In this scheme, deviations in the Higgs decay rates can be consistently described by mixing parameters even at next-to-leading order (NLO). We also compare our scheme with the conventional one and show that the results calculated by the new scheme are more closely aligned with tree-level expectations. This talk is based on the paper [arXiv:2411.18859 [hep-ph]].",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1917,6 +2076,7 @@
     "title": "Towards Ginzburg-Landau description of non-unitary \r\nminimal models and renormalization group flows",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1929,6 +2089,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1941,6 +2102,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1953,6 +2115,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1965,6 +2128,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1977,6 +2141,7 @@
     "title": "【大学院集中講義】暗黒物質の物理",
     "abstract": "暗黒物質の物理と、その周辺の話題について理解する。特に軽い暗黒物質（いわゆる波状暗黒物質）の一般的性質、およびその代表的模型（アクシオン、暗黒光子）に関する知識を得る。",
     "note": "10/22 13:00〜15:00, 15:20〜17:20、10/23 10:00〜12:00, 13:00〜15:00、10/24 10:00〜12:00。",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -1989,6 +2154,7 @@
     "title": "【教室談話会】量子センサーを用いた暗黒物質探査",
     "abstract": "暗黒物質の存在は、様々な天文観測によりほぼ確実視されていますが、その直接検出にはいまだ成功していません。このため、世界中で暗黒物質の直接検出を目指した多くの実験が進められています。本談話会では、近年、量子コンピュータの開発を通じて急速に発展してきた量子技術を、暗黒物質探査へ応用する最先端の取り組みを紹介します。特に、暗黒光子やアクシオンなどの「波動的」暗黒物質に焦点を当て、各種量子センサーがそれらの検出にどのように役立つかを解説します。また、最近始動した超伝導量子ビットを用いた暗黒物質探査実験についても触れる予定です。",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2001,6 +2167,7 @@
     "title": "Supernova axion emissivity with Δ(1232) resonance in heavy baryon chiral perturbation theory",
     "abstract": "In this talk, we evaluate the energy loss rate of supernovae induced by the axion emission process π− + p → n + a with the Δ(1232) resonance in the heavy baryon chiral perturbation theory for the first time. Given the axion-nucleon-∆ interactions, we include the previously ignored Δ-mediated graphs to the π− + p → n + a process. In particular, the Δ_0-mediated diagram can give a resonance contribution to the supernova axion emission rate when the center-of-mass energy of the pion and proton approaches the Δ(1232) mass. With these new contributions, we find that for the typical supernova temperatures, compared with the earlier work with the axion-nucleon (and axion-pion-nucleon contact) interactions, the supernova axion emissivity can be enhanced by a factor of ∼ 4(2) in the Kim-Shifman-Vainshtein-Zakharov model and up to a factor of ∼ 5(2) in the Dine-Fischler-Srednicki-Zhitnitsky model with small tanβ values. Remarkably, we notice that the Δ(1232) resonance gives a destructive contribution to the supernova axion emission rate at high supernova temperatures, which is a nontrivial result in this study.",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2013,6 +2180,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2023,8 +2191,9 @@
     "speaker": "Taiichi Nakanishi",
     "affiliation": "YITP",
     "title": "Subdimensional Particles and Geometry-Dependent Symmetries",
-    "abstract": "Recently, subdimensional particles, including fractons, have attracted much attention across different areas of physics.\nIn this talk, I will present a new field-theoretic realization of subdimensional particles that carefully incorporates the underlying foliation structure.\nThe resulting theory exhibits novel types of symmetries that are tightly tied to the background geometry, and shows several striking features compared to conventional field theories.\nThis talk is based on arXiv:2408.05048 (with H. Ebisu, M. Honda, and S. Shimamori) as well as ongoing works.",
+    "abstract": "Recently, subdimensional particles, including fractons, have attracted much attention across different areas of physics. In this talk, I will present a new field-theoretic realization of subdimensional particles that carefully incorporates the underlying foliation structure. The resulting theory exhibits novel types of symmetries that are tightly tied to the background geometry, and shows several striking features compared to conventional field theories. This talk is based on arXiv:2408.05048 (with H. Ebisu, M. Honda, and S. Shimamori) as well as ongoing works.",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2037,6 +2206,7 @@
     "title": "About analytic continuation of quantum field theories in non-integer dimensions",
     "abstract": "Analytic continuation in dimension has been used first as a way to regularize perturbative quantum field theory. But since the work of Wilson and Fisher, quantum field theory in d-dimension has been used more radically, to connect theories living say, in d=4, to theories in d=3 and d=2. Mathematically it's not fully clear what this means. I will give some thoughts about this subject, and I will describe some recent paradoxes which arise when one consider expansion of O(N) models around d=2, based on recent work with Fabiana De Cesare.",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2047,8 +2217,9 @@
     "speaker": "Tatsuya Yamaoka",
     "affiliation": "Osaka University",
     "title": "Non-singlet conserved charges and anomalies in 3+1D staggered fermions",
-    "abstract": "We study a $(3+1)$-dimensional staggered fermion Hamiltonian system with a finite-dimensional Hilbert space.\nIn addition to the conventional vector $\\mathrm{U}(1)_V$ symmetry generated by $Q_0$, we identify a set of new conserved charges $Q_i$ $(i = x,y,z)$.\nThese charges satisfy the Onsager algebra and represent previously unnoticed exact symmetries of the lattice Hamiltonian.\nWe show that, in the continuum limit, the conserved charges $Q_i$ become generators of $\\mathrm{U}(1)_{F_i}$ subgroups embedded in the chiral symmetry group $\\mathrm{SU}(2)_L \\times \\mathrm{SU}(2)_R$.\nFurthermore, we demonstrate that the charges $Q_i$ precisely encode information about the symmetry structure and quantum anomalies of the infrared quantum field theory.",
+    "abstract": "We study a $(3+1)$-dimensional staggered fermion Hamiltonian system with a finite-dimensional Hilbert space. In addition to the conventional vector $\\mathrm{U}(1)_V$ symmetry generated by $Q_0$, we identify a set of new conserved charges $Q_i$ $(i = x,y,z)$. These charges satisfy the Onsager algebra and represent previously unnoticed exact symmetries of the lattice Hamiltonian. We show that, in the continuum limit, the conserved charges $Q_i$ become generators of $\\mathrm{U}(1)_{F_i}$ subgroups embedded in the chiral symmetry group $\\mathrm{SU}(2)_L \\times \\mathrm{SU}(2)_R$. Furthermore, we demonstrate that the charges $Q_i$ precisely encode information about the symmetry structure and quantum anomalies of the infrared quantum field theory.",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2061,6 +2232,7 @@
     "title": "【博士論文公聴会】Fractional Topological Charge in Lattice Gauge Theories and Its Applications（格子ゲージ理論における分数トポロジカル電荷とその応用）",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2073,6 +2245,7 @@
     "title": "【博士論文公聴会】Application of Machine Learning to the Flavor Structure of Quarks and Leptons: Validation of Techniques and Implications for New Physics（素粒子のフレーバー構造に対する機械学習手法の有効性実証と新物理への示唆）",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2085,6 +2258,7 @@
     "title": "【博士論文公聴会】Phenomenology of Dark Matter and Neutrino in µ-τ Flavored Models（µ-τフレーバー模型における暗黒物質とニュートリノの現象論）",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2097,6 +2271,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2109,6 +2284,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2119,8 +2295,9 @@
     "speaker": "Toshiki Onagi",
     "affiliation": "YITP, Kyoto University",
     "title": "Conformal Bootstrap with Duality-Inspired Fusion Rules",
-    "abstract": "Since the establishment of Conformal Field Theory (CFT) by Belavin, Polyakov, and Zamolodchikov in 1984, which successfully solved the critical 2D Ising model, CFT has developed rapidly and become an indispensable framework for understanding critical phenomena. While the axiomatic system introduced by BPZ provides a classification for 2D critical phenomena with diverse applications, higher-dimensional theories lack the integrability found in two dimensions, leaving many problems unsolved to this day.\n\nIn this context, the Conformal Bootstrap program, revitalized by Slava Rychkov and others, has played a crucial role in understanding higher-dimensional critical phenomena by constraining the parameter space based solely on the theory's self-consistency.\n\nIn this seminar, I will discuss a novel method that incorporates duality-inspired fusion rules into the bootstrap equations. As a notable application, I will address the \"conformal window\" problem in three-dimensional QED (QED3), a long-standing open problem. QED3 is a vital model for understanding quark confinement; not only does it resemble the chiral phase transition of QCD at small flavor numbers, but it also allows for a rigorous proof of confinement and mass gap generation via the semiclassical analysis known as the Polyakov mechanism.",
+    "abstract": "Since the establishment of Conformal Field Theory (CFT) by Belavin, Polyakov, and Zamolodchikov in 1984, which successfully solved the critical 2D Ising model, CFT has developed rapidly and become an indispensable framework for understanding critical phenomena. While the axiomatic system introduced by BPZ provides a classification for 2D critical phenomena with diverse applications, higher-dimensional theories lack the integrability found in two dimensions, leaving many problems unsolved to this day.\nIn this context, the Conformal Bootstrap program, revitalized by Slava Rychkov and others, has played a crucial role in understanding higher-dimensional critical phenomena by constraining the parameter space based solely on the theory's self-consistency.\nIn this seminar, I will discuss a novel method that incorporates duality-inspired fusion rules into the bootstrap equations. As a notable application, I will address the \"conformal window\" problem in three-dimensional QED (QED3), a long-standing open problem. QED3 is a vital model for understanding quark confinement; not only does it resemble the chiral phase transition of QCD at small flavor numbers, but it also allows for a rigorous proof of confinement and mass gap generation via the semiclassical analysis known as the Polyakov mechanism.",
     "note": "開始時刻14:30に変更",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2131,8 +2308,9 @@
     "speaker": "Yoshiki Uchida",
     "affiliation": "Central China Normal University",
     "title": "Composite Asymmetric Dark Matter from Primordial Black Holes",
-    "abstract": "We investigate a cogenesis scenario for composite asymmetric dark matter framework: a dark sector has a similar strong dynamics to quantum chromodynamics in the standard model, and the dark-sector counterpart of baryons is the dark matter candidate.\nThe Hawking evaporation of primordial black holes plays the role of a source of heavy scalar particles whose CP-violating decay into quarks and dark quarks provides particle--anti-particle asymmetries in baryons and dark matter, respectively.\nPrimordial black holes should evaporate after the electroweak phase transition and before the big-bang nucleosynthesis for explaining the baryon asymmetry of the Universe and for consistent cosmology.\nWe find that this scenario explains the observed values for both baryon and dark matter energy densities when the heavy scalar particles have a mass of 10^6-10^9 GeV and the primordial black holes have masses of 10^7-10^9 g.\n\nThis talk is based on arXiv:2511.16354, which is currently under review in JHEP.",
+    "abstract": "We investigate a cogenesis scenario for composite asymmetric dark matter framework: a dark sector has a similar strong dynamics to quantum chromodynamics in the standard model, and the dark-sector counterpart of baryons is the dark matter candidate. The Hawking evaporation of primordial black holes plays the role of a source of heavy scalar particles whose CP-violating decay into quarks and dark quarks provides particle--anti-particle asymmetries in baryons and dark matter, respectively. Primordial black holes should evaporate after the electroweak phase transition and before the big-bang nucleosynthesis for explaining the baryon asymmetry of the Universe and for consistent cosmology. We find that this scenario explains the observed values for both baryon and dark matter energy densities when the heavy scalar particles have a mass of 10^6-10^9 GeV and the primordial black holes have masses of 10^7-10^9 g. \nThis talk is based on arXiv:2511.16354, which is currently under review in JHEP.",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2143,8 +2321,9 @@
     "speaker": "Shigeki Matsumoto",
     "affiliation": "IPMU",
     "title": "WIMPs: Where We Stand and What Comes Next",
-    "abstract": "Dark matter is one of the most persistent mysteries in modern physics. It is central to particle physics, cosmology, and astrophysics, yet the effort to identify and detect it has grown into an intrinsically interdisciplinary enterprise that involves atomic and nuclear physics, condensed matter physics, chemistry, and precision measurement. Although its gravitational imprint is firmly established, the microscopic nature of dark matter remains unknown. Remarkably, even its characteristic mass scale is largely unconstrained, spanning an enormous range from ultralight wave-like candidates around $10^{-22}\\,\\mathrm{eV}$ to macroscopic compact objects up to $\\sim 10^{35}\\,\\mathrm{g}$. This breadth has motivated a diverse set of theoretical proposals and search strategies across many energy, length, and time scales.\n\nIn this seminar, I will first give a structured overview of the dark matter problem, emphasizing how different mass regimes map onto distinct physical pictures and experimental approaches. I will then focus on a particularly well motivated framework, thermal dark matter, often discussed in connection with WIMPs. Thermal dark matter is defined by the assumption that the dark sector was once in thermal equilibrium with the Standard Model in the early Universe, and that the present day relic abundance was set dynamically through freeze out or closely related mechanisms. This paradigm is compelling because it ties the dark matter density to microphysics rather than initial conditions, is embedded in the successful thermal history of standard cosmology, and connects early Universe interactions to concrete experimental signatures today. Thermal candidates also arise naturally in broad classes of beyond the Standard Model theories, including supersymmetry, grand unification, and hidden sector constructions.\n\nFinally, I will summarize the current landscape of theoretical developments and the status of searches, from collider and intensity frontier probes to direct detection, indirect searches, and cosmological and astrophysical constraints. The goal is to provide a systematic and intuitive picture of where the leading opportunities and challenges lie across mass scales, and what near and mid term prospects may be most promising.",
+    "abstract": "Dark matter is one of the most persistent mysteries in modern physics. It is central to particle physics, cosmology, and astrophysics, yet the effort to identify and detect it has grown into an intrinsically interdisciplinary enterprise that involves atomic and nuclear physics, condensed matter physics, chemistry, and precision measurement. Although its gravitational imprint is firmly established, the microscopic nature of dark matter remains unknown. Remarkably, even its characteristic mass scale is largely unconstrained, spanning an enormous range from ultralight wave-like candidates around $10^{-22}\\,\\mathrm{eV}$ to macroscopic compact objects up to $\\sim 10^{35}\\,\\mathrm{g}$. This breadth has motivated a diverse set of theoretical proposals and search strategies across many energy, length, and time scales.\nIn this seminar, I will first give a structured overview of the dark matter problem, emphasizing how different mass regimes map onto distinct physical pictures and experimental approaches. I will then focus on a particularly well motivated framework, thermal dark matter, often discussed in connection with WIMPs. Thermal dark matter is defined by the assumption that the dark sector was once in thermal equilibrium with the Standard Model in the early Universe, and that the present day relic abundance was set dynamically through freeze out or closely related mechanisms. This paradigm is compelling because it ties the dark matter density to microphysics rather than initial conditions, is embedded in the successful thermal history of standard cosmology, and connects early Universe interactions to concrete experimental signatures today. Thermal candidates also arise naturally in broad classes of beyond the Standard Model theories, including supersymmetry, grand unification, and hidden sector constructions.\nFinally, I will summarize the current landscape of theoretical developments and the status of searches, from collider and intensity frontier probes to direct detection, indirect searches, and cosmological and astrophysical constraints. The goal is to provide a systematic and intuitive picture of where the leading opportunities and challenges lie across mass scales, and what near and mid term prospects may be most promising.",
     "note": "",
+    "status": "確定",
     "fy": 2025
   },
   {
@@ -2157,6 +2336,7 @@
     "title": "Soft Collinear Effective Theory for heavy dark matter annihilation: spin-0, 1/2, and 1",
     "abstract": "Electroweakly interacting stable particles in the ${\\cal O} (1-10)$ TeV mass range are well-motivated dark matter candidates with strong experimental prospects. Gamma-ray line-like features are expected to provide a smoking-gun signature for indirect detection and will be probed by future gamma-ray observations. However, a large mass hierarchy between heavy dark matter and electroweak mediators introduces theoretical complexities due to non-perturbative effects, making precise predictions challenging. In this talk, we review Effective Field Theory approaches to control such uncertainties and discuss the spin dependence of dark matter in the gamma-ray spectrum.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2169,6 +2349,7 @@
     "title": "Minimal Flavor Violation and Dark Matter",
     "abstract": "Minimal Flavor Violation (MFV) offers a compelling framework for exploring physics beyond the Standard Model (BSM). It postulates that the approximate U(3)^5 flavor symmetry in the Standard Model is also respected by BSM physics, with breaking controlled solely by quark and lepton Yukawa matrices. Within the MFV, any new physics sector predicts the same hierarchical patterns of flavor-violating observables as the Standard Model.\nInterestingly, MFV can also ensure the stability of the lightest of new QCD-singlet fields transforming nontrivially under the U(3)^5 flavor group, without introducing any ad hoc symmetry. Such a new flavored field can thus serve as a good dark matter candidate, provided it is electrically neutral. In this seminar, I will first review the basic idea of the MFV hypothesis and its implication for the stability of new flavored fields. I will then show that lifetimes of heavy flavor components can be much longer than the age of the Universe, thereby allowing these particles to act as decaying dark matter candidates. Lastly, I will discuss several phenomenological aspects of this multi-component dark matter scenario and comment on possible generalizations to the lepton sector and to broader symmetry structures.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2181,6 +2362,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2193,6 +2375,7 @@
     "title": "Modular Structures in N=4 supersymmetric Yang-Mills theory",
     "abstract": "In this talk I present recent results in the study of exact correlation functions of half-BPS operators in N=4 supersymmetric Yang-Mills theory (SYM) averaged over the space-time insertion points. I review how these integrated correlation functions can be obtained from a matrix model formulation of the N=4 path-integral and then move to present two different integrated correlation functions of four superconformal primary operators of the stress-tensor multiplet, holographically related to scattering amplitudes of 4-gravitons in type IIB superstring theory on an AdS_5 x S^5 background. A key player in this discussion is electro-magnetic duality of N=4 SYM which provides strong constraints on the coupling dependence of such observables. Lastly, I discuss an N=4 SYM integrated correlation function of two superconformal primary operators in the stress tensor multiplet in the presence of a half-BPS line defect operator, such as a Wilson line. Electro-magnetic duality is again fundamental in understanding the exact dependence from the complexified Yang-Mills coupling and the modular properties of such observables.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2205,6 +2388,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2217,6 +2401,7 @@
     "title": "Symmetry Spans and Enforced Gaplessness",
     "abstract": "Anomaly matching is a powerful tool for constraining possible infrared behavior using only the global symmetries of UV theories. For example, general anomalies for finite symmetries exclude the possibility of a unique gapped ground state. In this talk, I will explain another mechanism for constraining possible IR theories, based on a “symmetry span,” which is a pair of symmetries sharing a nontrivial subsymmetry.\nUsing general constraints imposed by symmetry spans on possible gapped theories, I will provide an application to enforced gaplessness, a phenomenon that forbids any relativistic gapped theory in the infrared. The mechanism introduced here can operate even for UV theories with only discrete symmetries and non-anomalous continuous symmetries, both of which admit well-understood lattice realizations.\nIn the talk, I will explain both continuum CFTs and lattice models that realize this enforced gaplessness.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2229,6 +2414,7 @@
     "title": "【水曜談話会】トポロジーと対称性：凝縮系から素粒子論へ",
     "abstract": "保存則、相転移、素粒子の分類など、対称性は理論物理学のさまざまな場面で私たちの理解を導いてきました。近年、その概念は「一般化対称性」へと拡張され、特に変換が群をなさない「圏論的対称性」が注目されています。圏論的対称性は量子力学特有の対称性であり、物性論から高エネルギー物理まで幅広い問題に新しい視点を与えます。本講演では、その基本的な考え方を紹介し、いくつかの応用について概観します。",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2241,6 +2427,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2253,6 +2440,7 @@
     "title": "6d Supergravity Blocks",
     "abstract": "We propose a systematic framework for constructing six-dimensional supergravity theories with eight supercharges that respect all known consistency constraints, including anomaly cancellation and the non-perturbative H-string constraints. The basic objects in this framework are supergravity blocks, which are minimal collections of tensor multiplets consisting of a single little string theory. Any consistent 6d N=(1,0) supergravity theory can then be obtained by gluing compatible blocks and subsequently enhancing the gauge algebras and matter content. As a first step toward establishing this framework concretely, we provide a complete classification of the non-Higgsable supergravity blocks, namely those built from tensor multiplets that support only non-Higgsable gauge algebras.",
     "note": "開始時刻・部屋変更",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2265,6 +2453,7 @@
     "title": "What happens to wavepackets of fermions when scattered by the Maldacena-Ludwig wall?",
     "abstract": "In four-dimensional QED, the scattering of a fermion off a monopole leads to the Callan-Rubakov problem: the incoming elementary fermion turns into an exotic excitation with fractional quantum numbers. In the s-wave approximation, this problem reduces to a two-dimensional boundary CFT. In the four-flavor case, the monopole boundary condition can be described, after unfolding, by a non-invertible defect known as the Maldacena-Ludwig wall.\nIn this talk, I will discuss the results of [arXiv:2603.25508], in which we obtained an explicit expression for the outgoing state of a fermion-antifermion pair scattered off the Maldacena-Ludwig wall. We showed that the energy density and charge density remain localized and carry the expected fractional charge, while the expectation value of the number of original fermions diverges in the sharply localized limit.",
     "note": "木曜開催、開始時刻・部屋変更",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2277,6 +2466,7 @@
     "title": "Holography with ADE singularities",
     "abstract": "I will talk about aspects of the AdS/CFT correspondence for N=4 U(N) super Yang-Mills theory on S^3/\\Gamma, where \\Gamma is a finite subgroup of SU(2) leading to an ADE singularity in the bulk AdS geometry. I will show that a large vacuum degeneracy arises from the choice of gauge holonomy on S^3/\\Gamma. On the gravity side, I will argue that the bulk ADE singularity supports topological degrees of freedom responsible for this degeneracy, which admit an effective description in terms of a 3d level-N Chern-Simons theory, whose gauge group is determined by \\Gamma. Finally, I will comment on how the one-form symmetries of the N=4 super Yang-Mills theory are realized on the Chern-Simons theory side.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2289,6 +2479,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2301,6 +2492,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2313,6 +2505,7 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2325,6 +2518,7 @@
     "title": "Revisiting neutrino oscillations in vacuum with wave packets",
     "abstract": "Neutrino oscillations have attracted considerable interest both experimentally and theoretically, and have been the subject of vigorous research for many years. One theoretically sound derivation of neutrino oscillations (in vacuum) is to describe them as wave-packet transitions. However, conventional derivations have relied on several presumptions, such as the use of asymptotic forms of the wave-packet profile. In this talk, we will discuss how a generalised formula can be derived to describe a wider range of situations, in which certain presumptions are relaxed, specifically focusing on the Gaussian wave packet state.",
     "note": "水曜開催、開始時刻を15:00から16:00に訂正、部屋をW1-B212からW1-B720に変更",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2335,8 +2529,9 @@
     "speaker": "Rajath Radhakrishnan",
     "affiliation": "University of Oxford",
     "title": "Non-invertible symmetries of higher-dimensional QFTs act (almost) invertibly on local operators",
-    "abstract": "Symmetries of a quantum field theory are implemented by topological operators. These are special extended operators whose correlation functions are insensitive to continuous deformations of their support. The classification of generalized symmetries thus reduces to understanding the spectrum of such topological operators across different codimensions.\n\nWhile a generic QFT may admit infinitely many topological operators, their topological nature imposes strong consistency conditions on their structure. In this talk, I will present a set of such constraints in 2+1 and 3+1 dimensions and highlight how they severely restrict the spectrum of topological operators in higher dimensions, in contrast to 1+1 dimensions. Using these constraints, I will argue that the action of non-invertible symmetries on local operators in higher dimensions is highly restricted. In particular, this action is either invertible or, or can be rendered invertible by gauging an appropriate higher-form symmetry. This talk is based on the paper arXiv: 2603.03438 with Pavel Putrov.",
+    "abstract": "Symmetries of a quantum field theory are implemented by topological operators. These are special extended operators whose correlation functions are insensitive to continuous deformations of their support. The classification of generalized symmetries thus reduces to understanding the spectrum of such topological operators across different codimensions.\nWhile a generic QFT may admit infinitely many topological operators, their topological nature imposes strong consistency conditions on their structure. In this talk, I will present a set of such constraints in 2+1 and 3+1 dimensions and highlight how they severely restrict the spectrum of topological operators in higher dimensions, in contrast to 1+1 dimensions. Using these constraints, I will argue that the action of non-invertible symmetries on local operators in higher dimensions is highly restricted. In particular, this action is either invertible or, or can be rendered invertible by gauging an appropriate higher-form symmetry. This talk is based on the paper arXiv: 2603.03438 with Pavel Putrov.",
     "note": "木曜開催",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2349,6 +2544,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2361,6 +2557,7 @@
     "title": "Remarks on invertible phases with non-onsite symmetry",
     "abstract": "We consider invertible phases protected by non-onsite symmetries carrying nontrivial lattice anomaly indices. While lattice anomalies are usually viewed as obstructions to symmetric short-range-entangled (SRE) states, we show that anomalous lattice symmetries can nevertheless admit invertible phases that are not SRE, and can moreover shift the set of symmetry-compatible invertible phases. In particular, we consider a fermionic Z4F symmetry, symmetric invertible phases have integer chiral central charge, whereas a non-onsite symmetry with nontrivial lattice anomaly index obstructs all such phases despite having trivial continuum 't Hooft anomaly. We resolve this by constructing an exact exponentially quasi-local Z4F symmetry of a p+ip superconductor with c- = 1/2. We compute its lattice anomaly, and find that the symmetry indeed forbids integer c- invertible states. The allowed invertible phases are consequently shifted to c- in Z + 1/2. By gauging the fermion parity of the p+ip superconductor, one obtains an Ising topological order enriched by a Z4 symmetry. We describe the corresponding symmetry structure in terms of a fusion 2-category. We further show that the p+ip state admits an enlarged non-onsite U(1)f symmetry, providing an analogue of fractional quantum Hall response in an invertible phase. This non-onsite U(1)f symmetry again forbids Chern insulators carrying integer c-, while being compatible with invertible states with c- in Z+1/2. This result motivates a systematic study of new classes of invertible phases and spin liquids enriched by non-onsite symmetries. The talk will be based on recent works 2609.12042, 2608.12455.",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2373,6 +2570,7 @@
     "title": "【修論構想】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2385,6 +2583,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2397,6 +2596,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2409,6 +2609,7 @@
     "title": "de Sitter holography from a Lorentzian torus",
     "abstract": "We show that the quantum entanglement between the conformal field theories (CFTs) living on the future and past boundaries in the de Sitter/conformal field theory (dS/CFT) correspondence can be described by Wick rotating to a geometry with two timelike directions. We propose a new realization of the dS/CFT correspondence in which quantum gravity on this two-time geometry is holographically dual to a CFT defined on a Lorentzian torus. We show that this duality reproduces key features of dS holography, including the dS entropy, correlation functions, and pseudoentropy. Finally, by extending the framework of path-integral optimization, we explain how dS spacetime emerges from the CFT on the Lorentzian torus.",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2421,6 +2622,7 @@
     "title": "A particle on a ring or: how I learned to stop worrying and love theta-vacua",
     "abstract": "Although the QCD Lagrangian allows CP violation by the theta-term, no such effect has been observed yet. This puzzle is called the strong CP problem. In this talk, I will review a recent debate on the order of limit in the path integral formulation of strong CP violation, and discuss the validity of the formulation by focusing on quantum mechanics on a circle.",
     "note": "水曜日開催・部屋変更",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2433,6 +2635,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2445,6 +2648,7 @@
     "title": "【水曜談話会】Applied Resource Theory of Asymmetry",
     "abstract": "The resource theory of asymmetry provides a systematic framework for quantifying symmetry breaking. After a brief introduction to the resource theory of asymmetry, I will\ndiscuss its applications in many-body physics. I will emphasize how the resource-theoretic viewpoint determines which measures of asymmetry are physically reliable, and discuss how different monotones capture distinct aspects of symmetry breaking.",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2457,6 +2661,7 @@
     "title": "Center-Twisted Gribov Spectra and the Question of Confinement",
     "abstract": "Color confinement in Yang–Mills theory has been studied from several viewpoints, including the Gribov–Zwanziger scenario and center symmetry. In this talk, I will investigate their possible connection using the twisted partition function associated with the electric $\\mathbb{Z}_N^{[1]}$ 1-form symmetry.On a finite torus with a nontrivial ’t Hooft twist, I will discuss how the twist modifies the Faddeev–Popov spectrum and study the resulting finite-volume response in the refined Gribov–Zwanziger framework. The analysis also clarifies what is still missing for a direct connection to a center-symmetry criterion for confinement.",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2469,6 +2674,7 @@
     "title": "【M1文献紹介】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
@@ -2481,10 +2687,11 @@
     "title": "【Journal Club】",
     "abstract": "",
     "note": "",
+    "status": "確定",
     "fy": 2026
   },
   {
-    "id": 208,
+    "id": 209,
     "date": "2026-12-14",
     "time": "15:00",
     "room": "W1-D315",
@@ -2493,6 +2700,7 @@
     "title": "Numerical tests of continuum chiral fermions coupled to lattice gauge fields",
     "abstract": "We present numerical studies of a formulation of chiral gauge theories in which continuum Weyl fermions are coupled to interpolated lattice gauge fields. The fermion weight consists of a Pauli-Villars regularized magnitude and an eta-invariant phase evaluated with APS boundary conditions in one higher dimension. In two dimensions, we test this formulation in the 3450 chiral Schwinger model by comparing complex fermion weights, physical observables, and correlation functions involving zero modes with exact continuum results. In four dimensions, we examine the magnitude and phase of fermion weights in an anomaly-free SU(5) gauge theory for both Abelian and non-Abelian backgrounds. Particular attention is paid to the cancellation of bulk-extension dependence in both dimensions. Finally, we discuss our ongoing numerical studies based on a second-order formulation with local boundary conditions.",
     "note": "",
+    "status": "確定",
     "fy": 2026
   }
 ]
