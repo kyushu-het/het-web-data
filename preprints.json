@@ -3898,5 +3898,15 @@
     "inspireUrl": "https://inspirehep.net/literature/3233860",
     "journalRef": "",
     "doiUrl": ""
+  },
+  {
+    "reportNumber": "KYUSHU-HET-393",
+    "authors": "Justin Kaidi",
+    "title": "Haagerup Symmetry in String Theory",
+    "arxivId": "2612.02358",
+    "arxivUrl": "https://arxiv.org/abs/2612.02358",
+    "inspireUrl": "https://inspirehep.net/literature/3235927",
+    "journalRef": "",
+    "doiUrl": ""
   }
 ]
