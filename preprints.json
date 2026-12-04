@@ -3908,5 +3908,15 @@
     "inspireUrl": "https://inspirehep.net/literature/3235927",
     "journalRef": "",
     "doiUrl": ""
+  },
+  {
+    "reportNumber": "KYUSHU-HET-394",
+    "authors": "Okuto Morikawa, Soma Onoda",
+    "title": "Exact bosonized phases as a benchmark for the lattice $\\eta$ invariant\nin two dimensions",
+    "arxivId": "2612.03852",
+    "arxivUrl": "https://arxiv.org/abs/2612.03852",
+    "inspireUrl": "https://inspirehep.net/literature/3237044",
+    "journalRef": "",
+    "doiUrl": ""
   }
 ]
