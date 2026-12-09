@@ -3918,5 +3918,25 @@
     "inspireUrl": "https://inspirehep.net/literature/3237044",
     "journalRef": "",
     "doiUrl": ""
+  },
+  {
+    "reportNumber": "KYUSHU-HET-395",
+    "authors": "Shihwen Hor, Fangchao Liu, Yuichiro Nakai, and Hajime Otsuka",
+    "title": "Spontaneous CP Violation in Split Supersymmetry",
+    "arxivId": "2612.10254",
+    "arxivUrl": "https://arxiv.org/abs/2612.10254",
+    "inspireUrl": "https://inspirehep.net/literature/3239284",
+    "journalRef": "",
+    "doiUrl": ""
+  },
+  {
+    "reportNumber": "KYUSHU-HET-396",
+    "authors": "Sorato Nagao and Hiroshi Suzuki",
+    "title": "The $U(1)$ gauge interaction in a 4D unitary quantum field theory cannot be asymptotically safe",
+    "arxivId": "2612.09887",
+    "arxivUrl": "https://arxiv.org/abs/2612.09887",
+    "inspireUrl": "https://inspirehep.net/literature/3239217",
+    "journalRef": "",
+    "doiUrl": ""
   }
 ]
