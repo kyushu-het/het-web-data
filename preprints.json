@@ -3938,5 +3938,15 @@
     "inspireUrl": "https://inspirehep.net/literature/3239217",
     "journalRef": "",
     "doiUrl": ""
+  },
+  {
+    "reportNumber": "KYUSHU-HET-397",
+    "authors": "Hajime Otsuka",
+    "title": "Non-Invertible CP Symmetries in the Two-Higgs-Doublet Model",
+    "arxivId": "2612.14456",
+    "arxivUrl": "https://arxiv.org/abs/2612.14456",
+    "inspireUrl": "https://inspirehep.net/literature/3240223",
+    "journalRef": "",
+    "doiUrl": ""
   }
 ]
