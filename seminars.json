@@ -2715,5 +2715,18 @@
     "note": "",
     "status": "確定",
     "fy": 2026
+  },
+  {
+    "id": 215,
+    "date": "2027-02-12",
+    "time": "",
+    "room": "W1-D315",
+    "speaker": "Ayuki Kamada (鎌田歩樹)",
+    "affiliation": "Warwaw University (ワルシャワ大学)",
+    "title": "Dark matter from dark strong dynamics",
+    "abstract": "The nature of dark matter (DM) is one of most important mysteries not only in cosmology, but also in particle physics.\nDark hadrons, appearing in dark strong dynamics akin to our quantum chromodynamics, are naturally long-lived and thus a viable candidate of DM.\nSince their scattering cross section is expected to be as large as our hadrons, they realize so-called self-interacting dark matter (SIDM), which is a possible solution to apparent discrepancies between collisionless cold dark matter and observations.\nIn this talk, after reviewing these aspects, we introduce two scenarios: dark pion DM and dark nucleon DM.\nIn particular, we describe uncertainties arising from the non-perturbative nature of dark strong dynamics, when confronting these DM candidates with experiments and observations.",
+    "note": "",
+    "status": "確定",
+    "fy": 2026
   }
 ]
