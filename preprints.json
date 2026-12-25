@@ -3958,5 +3958,15 @@
     "inspireUrl": "https://inspirehep.net/literature/3240223",
     "journalRef": "",
     "doiUrl": ""
+  },
+  {
+    "reportNumber": "KYUSHU-HET-399",
+    "authors": "Tatsuo Kobayashi, Tomoyasu Kori, Shuhei Miyamoto, Ryusei Nishida, and Hajime Otsuka",
+    "title": "Arithmetic Structure of Type IIB Flux Vacua: Complex Multiplication, Hecke Correspondences and Farey Structures",
+    "arxivId": "2612.36249",
+    "arxivUrl": "https://arxiv.org/abs/2612.36249",
+    "inspireUrl": "https://inspirehep.net/literature/3246674",
+    "journalRef": "",
+    "doiUrl": ""
   }
 ]
